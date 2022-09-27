@@ -1,4 +1,3 @@
-# Inherited Project Refactoring Walkthrough
 :mage: Glad to see you've made it to training... welcome!
 
 This workshop consists of three parts:  
