@@ -15,7 +15,7 @@ It's dangerous to go alone - take these!
   Use this as a reference for best practices. Every team will have their own for 
   different reasons - the takeaway here is that there **should be consistentcy**
   in whichever practices are used!
-- [Decluttering Exercise](https://whimsical.com/decluttering-excercise-SMjRqnbuoMM2yPypsMrwzx)
+- [Decluttering Exercise](https://whimsical.com/template-decluttering-exercise-DsL7x9VgdNgLKi5ujBtVM4)
   This contains the decluttering exercise we'll be performing in this section. Copy this for your own usage.
 
 
@@ -172,7 +172,7 @@ Now we're going to focus in on one flow of data - we want to choose a small chun
 🧙 TIME FOR DECLUTTERING! 🪄 
 In your copy of the decluttering exercise, the logic found in our flow's joins and filters have been added. You have two spaces: **Solid Business Logic** and **Business Intelligence Logic**. Move the pieces of logic to their appropriate spaces.
 
-- [ ] If you haven't already, copy the [decluttering exercise](https://whimsical.com/decluttering-excercise-SMjRqnbuoMM2yPypsMrwzx)
+- [ ] If you haven't already, copy the [decluttering exercise](https://whimsical.com/template-decluttering-exercise-DsL7x9VgdNgLKi5ujBtVM4)
 - [ ] Move each piece of logic to the areas you think they fit most.
 
 &nbsp;
