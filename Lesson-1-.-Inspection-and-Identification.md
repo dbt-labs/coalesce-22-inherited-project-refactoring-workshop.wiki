@@ -2,7 +2,7 @@
 In this lesson, we'll be inspecting the DAG and code in the project and identifying some things about the overall structure.  
 This will be essential knowledge to create our roadmap!  
   
-If you haven't prepared, go back and complete the steps in the [README](https://github.com/dbt-labs/coalesce-22-inherited-project-refactoring-workshop/blob/d124ed3a6c5e7c6ee4d4fdcbb5bf7fc95e57667f/README.md) before starting.
+If you haven't prepared, go back and complete the steps in the [README](https://github.com/dbt-labs/coalesce-22-inherited-project-refactoring-workshop/blob/main/README.md) before starting.
 
 ## 🎒 Starter Items 
 It's dangerous to go alone - take these!
