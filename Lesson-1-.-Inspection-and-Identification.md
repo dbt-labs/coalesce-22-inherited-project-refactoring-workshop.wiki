@@ -2,7 +2,7 @@
 In this lesson, we'll be inspecting the DAG and code in the project and identifying some things about the overall structure.  
 This will be essential knowledge to create our roadmap!
 
-## **Starter Items**  
+## Starter Items 
 :school_satchel: It's dangerous to go alone - take these!
 - [The `dbt_project_evaluator` package's README](https://github.com/dbt-labs/dbt-project-evaluator/blob/main/README.md#direct-join-to-source)  
   Use this as a guide to find the monsters in that DAG. This package was created
@@ -17,7 +17,7 @@ This will be essential knowledge to create our roadmap!
   This contains the decluttering exercise we'll be performing in this section. Copy this for your own usage.
 
 
-## ** Walkthrough
+## Walkthrough
 
 :orange_book: Lesson 1 . Inspection and Identification
 
