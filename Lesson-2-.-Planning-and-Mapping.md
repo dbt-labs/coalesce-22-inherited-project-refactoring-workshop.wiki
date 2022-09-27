@@ -1,4 +1,4 @@
-## Lesson 2: Planning and Mapping
+## Lesson 2 . Planning and Mapping
 
 **:sparkles: You've just acquired a new item!**
 - [Diagramming Exercise](https://whimsical.com/template-diagramming-exercise-Lpfs9DUN3E9oL4nB9GsVjz)  
