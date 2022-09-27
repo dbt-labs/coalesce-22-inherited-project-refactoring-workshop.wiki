@@ -8,7 +8,7 @@ While the Refactoring course focuses on migrating code from one system to anothe
 - Building skills for refining your roadmap easing the refactoring process
 
 This workshop consists of three parts:  
-:orange_book: Part 1: [Inspection and Identification](#orangebook-lesson-1-inspection-and-identification)  
+:orange_book: Part 1: [Inspection and Identification](https://github.com/dbt-labs/coalesce-22-inherited-project-refactoring-workshop/wiki/1.-Inspection-and-Identification)  
 :green_book: Part 2: [Planning and Mapping](#greenbook-lesson-2-planning-and-mapping)  
 :blue_book: Part 3: [Tooling and Refinement](#bluebook-lesson-3-tooling-and-refinement)  
 
