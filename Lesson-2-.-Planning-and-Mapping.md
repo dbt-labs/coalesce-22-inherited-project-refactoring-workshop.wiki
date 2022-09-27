@@ -21,6 +21,15 @@ We're going to hop in to diagramming to get the juices flowing! Use the diagram 
   - (Optional) Use yellow to signify any models building up to the data product, but happen after the first layer
   - (Optional) Use grey to represent the reports which consume the data products.
 
+### Unit 1: Whiteboarding
+- Start implementing better practices for naming and architecture that you may have flagged in your notes from Lesson 1 as you work through 
+  the following:
+  - [ ] Create your first layer of models - one model for each source node.  
+  - [ ] Create a node which will be our ending data product. In Lesson 1 we identified this data entity represents parts and their suppliers. 
+    Be sure to name it accordingly.
+  - [ ] Create the nodes which will consume our ending data product in order to reproduce the results necessary for stakeholders.
+  - [ ] If you haven't already, link up your dependencies!
+
 <details>
   <summary> 🗒️ Example notes from Lesson 1 </summary>
 
@@ -41,13 +50,6 @@ We're going to hop in to diagramming to get the juices flowing! Use the diagram 
   | | There are datasets which shouldn't have to be rejoined - see if we can create a more flexible data set by adding fields vs. rejoining to get fields that were left out of a data set |
 
 </details>
-
-- [ ] Create your first layer of models - one model for each source node. Follow the rules in the notes for model naming conventions.
-  Example: `stg_tpch__customers`
-- [ ] Create a node which will be our ending data product. In Lesson 1 we saw that this data entity represents parts and their suppliers, so 
-  name this node `dim_supplier_parts`.
-- [ ] Create the nodes which will consume our entity `dim_supplier_parts` in order to get the results we need for stakeholders.
-- [ ] If you haven't already, link up your dependencies!
 
 <details>
   <summary> ✅ Example DAG Idea (🧙 No peeking before completing this unit!) </summary>
