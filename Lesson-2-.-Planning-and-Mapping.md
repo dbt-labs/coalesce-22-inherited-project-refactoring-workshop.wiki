@@ -22,8 +22,7 @@ We're going to hop in to diagramming to get the juices flowing! Use the diagram 
   - (Optional) Use grey to represent the reports which consume the data products.
 
 ### Unit 1: Whiteboarding
-- Start implementing better practices for naming and architecture that you may have flagged in your notes from Lesson 1 as you work through 
-  the following:
+Start implementing better practices for naming and architecture that you may have flagged in your notes from Lesson 1 as you work through the following:
   - [ ] Create your first layer of models - one model for each source node.  
   - [ ] Create a node which will be our ending data product. In Lesson 1 we identified this data entity represents parts and their suppliers. 
     Be sure to name it accordingly.
