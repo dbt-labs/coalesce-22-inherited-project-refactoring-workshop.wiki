@@ -1,4 +1,4 @@
-# Lesson 1: Inspection and Identification
+# Lesson 1 . Inspection and Identification
 
 ## :mage: Welcome to your first lesson!
 In this lesson, we'll be inspecting the DAG and code in the project and identifying some things about the overall structure.  
