@@ -2,8 +2,8 @@
 In this lesson, we'll be inspecting the DAG and code in the project and identifying some things about the overall structure.  
 This will be essential knowledge to create our roadmap!
 
-## Starter Items 
-:school_satchel: It's dangerous to go alone - take these!
+## 🎒 Starter Items 
+It's dangerous to go alone - take these!
 - [The `dbt_project_evaluator` package's README](https://github.com/dbt-labs/dbt-project-evaluator/blob/main/README.md#direct-join-to-source)  
   Use this as a guide to find the monsters in that DAG. This package was created
   from Professional Services team at dbt Labs, and identifies all of the practices
@@ -17,10 +17,10 @@ This will be essential knowledge to create our roadmap!
   This contains the decluttering exercise we'll be performing in this section. Copy this for your own usage.
 
 
-## Walkthrough
+## 📙 Walkthrough
 
 ### Unit 1: Project Overview  
-📙 We want to gain an understanding of important focal points for our refactor. In this section we'll be giving the project a broad overview, which will get us going in the right direction and come in handy when we're ready to plan additional trainings or revamp onboarding materials. We don't need to totally understand the logic in the models at this point!
+We want to gain an understanding of important focal points for our refactor. In this section we'll be giving the project a broad overview, which will get us going in the right direction and come in handy when we're ready to plan additional trainings or revamp onboarding materials. We don't need to totally understand the logic in the models at this point!
 
   - [ ] [Generate the documentation](https://docs.getdbt.com/docs/building-a-dbt-project/documentation) for the main branch  
   - [ ] Open the [DAG](https://docs.getdbt.com/docs/building-a-dbt-project/documentation#navigating-the-documentation-site) viewer using the 
