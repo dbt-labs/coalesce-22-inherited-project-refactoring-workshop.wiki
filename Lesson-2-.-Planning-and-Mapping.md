@@ -63,5 +63,5 @@ Start implementing better practices for naming and architecture that you may hav
 
 &nbsp;
 
-| 🧙 How'd you do? Just kidding - I know you did great! And now you're ready for the next lesson. [See you there!](https://github.com/dbt-labs/coalesce-22-inherited-project-refactoring-workshop/wiki/Lesson-2-.-Planning-and-Mapping) 🪄 |
+| 🧙 How'd you do? Just kidding - I know you did great! And now you're ready for the next lesson. [See you there!](https://github.com/dbt-labs/coalesce-22-inherited-project-refactoring-workshop/wiki/Lesson-3-.-Tooling-and-Refinement) 🪄 |
 |---|
