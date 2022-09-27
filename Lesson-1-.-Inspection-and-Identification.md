@@ -216,4 +216,4 @@ In your copy of the decluttering exercise, the logic found in our flow's joins a
 </details>
 
 ## 🥇 Completion
-🧙 You're really good at this! 😤 You're ready for the next lesson. Off you go! 🐝 
+🧙 You're really good at this! 😤 You're ready for the next lesson. [Off you go!](https://github.com/dbt-labs/coalesce-22-inherited-project-refactoring-workshop/wiki/Lesson-2-.-Planning-and-Mapping) 🐝 
