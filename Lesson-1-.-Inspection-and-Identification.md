@@ -101,27 +101,26 @@ We want to gain an understanding of important focal points for our refactor. In 
 ---
 
 ### Unit 2: Drilling Down  
-📙 
+Now we're going to focus in on one flow of data - we want to choose a small chunk of work to inspect. This will help give us ideas for how we'd like to refactor, and isn't as overwhelming as looking at the entire DAG!
 
-2. **Pick one data flow to inspect**  
-   - [ ] Focus in on the `+EUR_LOWCOST_BRASS_SUPPLIERS+` flow.  
-     - [ ] Type `+EUR_LOWCOST_BRASS_SUPPLIERS+` into the `--select` pane located at the bottom of the DAG viewer
-     - [ ] Hit `enter` or click `Update Graph`  
-   - [ ] Record your answer the following questions:
-     - ❓ Which underlying data sets do we need to recreate this flow?
-     - ❓ What is the main data entity / idea that is being modeled?
-     - ❓ Which points from the dbt Project Evaluator README jump out at you?
-     - Inspect the `min_supply_cost` model:
-       - ❓ What are some ways you could accomplish how this is used in fewer models?
-       - ❓ Is the logic in the model complex? Does it warrant being a separate model?
-       - ❓ Is this model used by more than one model?
-     - ❓ Why does the `UK_Lowcost_Brass_Suppliers` model join in `supplier` data when it is already used in it's dependency
+- [ ] Focus in on the `+EUR_LOWCOST_BRASS_SUPPLIERS+` flow.  
+- [ ] Type `+EUR_LOWCOST_BRASS_SUPPLIERS+` into the `--select` pane located at the bottom of the DAG viewer
+      - Hit `enter` or click `Update Graph`  
+- [ ] Record your answer the following questions:
+      - ❓ Which underlying data sets do we need to recreate this flow?
+      - ❓ What is the main data entity / idea that is being modeled?
+      - ❓ Which points from the dbt Project Evaluator README jump out at you?
+      - Inspect the `min_supply_cost` model:
+        - ❓ What are some ways you could accomplish how this is used in fewer models?
+        - ❓ Is the logic in the model complex? Does it warrant being a separate model?
+        - ❓ Is this model used by more than one model?
+      - ❓ Why does the `UK_Lowcost_Brass_Suppliers` model join in `supplier` data when it is already used in it's dependency
        `EUR_LOWCOST_BRASS_SUPPPLIERS`?
-     - ❓ Could we create one model which aupply enough data to create both the `EUR` and `UK` models? Why or why not?
+      - ❓ Could we create one model which aupply enough data to create both the `EUR` and `UK` models? Why or why not?
     
-     &nbsp;
+&nbsp;
      
-     <details>
+<details>
       <summary> ✅ Example Answer (:mage: No peeking until you do the exercise!) </summary>
 
       &nbsp;
@@ -152,7 +151,7 @@ We want to gain an understanding of important focal points for our refactor. In 
 
       - **_:question: Could we create one model which aupply enough data to create both the `EUR` and `UK` models? Why or why not?_**  
         I think so! Both `UK` and `EUR` models have a commonality; they both use the main idea supplier parts. We should be able to make this data set and then filter easily for each model based on their needs.
-  </details>
+</details>
 
 ---
 
