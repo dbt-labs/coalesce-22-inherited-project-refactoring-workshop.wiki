@@ -1,4 +1,4 @@
-:mage: Welcome to your first lesson!
+## 🧙 Welcome to your first lesson!
 In this lesson, we'll be inspecting the DAG and code in the project and identifying some things about the overall structure.  
 This will be essential knowledge to create our roadmap!
 
@@ -19,88 +19,89 @@ This will be essential knowledge to create our roadmap!
 
 ## Walkthrough
 
-:orange_book: Ready to go? 
+### Unit 1: Project Overview  
+📙 We want to gain an understanding of important focal points for our refactor. In this section we'll be giving the project a broad overview, which will get us going in the right direction and come in handy when we're ready to plan additional trainings or revamp onboarding materials. We don't need to totally understand the logic in the models at this point!
 
-1. **Spin up the documentation**
-   - [ ] [Generate the documentation](https://docs.getdbt.com/docs/building-a-dbt-project/documentation) for the main branch  
-   - [ ] Open the [DAG](https://docs.getdbt.com/docs/building-a-dbt-project/documentation#navigating-the-documentation-site) viewer using the icon in the lower right hand corner of the documentation site.
-   - [ ] Inspect the DAG and code for inefficient practices at a high level:  
-     | ℹ️ | The goal is to gather information on repeated practices, which will give us a broad understanding of where to start and will come in handy when we need to take on more apprentices. We don't need to know what the logic is doing at this point! |
-     |----|------|
-     - Keep the dbt Project Evaluator README dbt Labs style guide open as a reference.  
-     - Inspect the model code and full DAG
-     - Take mental or physical notes of practices which:  
-       - are possible inefficiencies according to the project evaluator README
-       - should be tidied up according to the style guide
+  - [ ] [Generate the documentation](https://docs.getdbt.com/docs/building-a-dbt-project/documentation) for the main branch  
+  - [ ] Open the [DAG](https://docs.getdbt.com/docs/building-a-dbt-project/documentation#navigating-the-documentation-site) viewer using the 
+      icon in the lower right hand corner of the documentation site.
+  - [ ] Inspect the full DAG and code for inefficient practices at a high level.  
+      - Keep the dbt Project Evaluator README dbt Labs style guide open as a reference.  
+  - [ ] Take mental or physical notes of practices which:  
+      - are possible inefficiencies according to the project evaluator README
+      - should be tidied up according to the style guide
   
-     &nbsp;
-  
-     <details> 
-      <summary> ✅ Example Answer (:mage: No peeking until you do the exercise!) </summary>
-  
-      &nbsp;
+&nbsp;
 
-      The following is an example of the findings you may have discovered during
-      your overview of the project!
+<details> 
+    <summary> ✅ Example Answer (:mage: No peeking until you do the exercise!) </summary>
 
-      ### Findings 
-      ---
-      **DAG**
-      - **_Direct joins from sources_**   
-        Joining directly from the source makes it easier to make unintended changes of fundamental data sets.  
- 
-      - **_Rejoining of upstream concepts_**  
-        At one point in the DAG, we have all the data we need. We could see if we can make all the selections and calculations we need at the 
-        first instance of those joins, which would lessen the need for additional joins. This would help free up compute resources.
+    &nbsp;
 
-      - **_Ending nodes which jump off of sources_**  
-        If we create a model to standardize our data source, we can reduce tedious maintenance overhead when the data sources change.
+    The following is an example of the findings you may have discovered during
+    your overview of the project!
 
-      - **_Repeated joins_**  
-        This is typically unnecessary - creating one model which conducts the join and reusing the result set created modularization in our 
-        project (making it less complicated), and can be optimized to reduce the load on our compute resources.
-      
-      **Folder and File Tree**
-      - **_No standard naming conventions_**  
-        Onboarding employees won't get any structural information from the file names or folder structure alone. It can be equally hard to use
-        and gather information from while developing.
+    ### Findings 
+    ---
+    **DAG**
+    - **_Direct joins from sources_**   
+    Joining directly from the source makes it easier to make unintended changes of fundamental data sets.  
 
-      - **_Limited organization of models within folders_**  
-        The folder structure doesn't give us hints for where the transformation flows start and end, which can result in extended onboarding 
-        and dev time.
+    - **_Rejoining of upstream concepts_**  
+    At one point in the DAG, we have all the data we need. We could see if we can make all the selections and calculations we need at the 
+    first instance of those joins, which would lessen the need for additional joins. This would help free up compute resources.
 
-      - **_No way to identify data sets consumed by stakeholders_**  
-        Managing permission sets and understanding the points at which data sets should be open to the rest of the org will be time-consuming.
-        It also opens more space for making human errors, such as assigning permissions to the wrong data sets or changing data sets you 
-        didn't think were being used by stakeholders.
+    - **_Ending nodes which jump off of sources_**  
+    If we create a model to standardize our data source, we can reduce tedious maintenance overhead when the data sources change.
 
-      - **_One file for all sources_**  
-        As our project scales, data sources may become cumbersome to find and maintain.
+    - **_Repeated joins_**  
+    This is typically unnecessary - creating one model which conducts the join and reusing the result set created modularization in our 
+    project (making it less complicated), and can be optimized to reduce the load on our compute resources.
+    
+    **Folder and File Tree**
+    - **_No standard naming conventions_**  
+    Onboarding employees won't get any structural information from the file names or folder structure alone. It can be equally hard to use
+    and gather information from while developing.
 
-      - **_No layering concepts_**  
-        Without purposeful layers, our developer's work becomes harder to maintain - there isn't anything flagging whether a model's purpose 
-        is to clean data, utilize a step towards the end result, or to be consumed by stakeholders.
+    - **_Limited organization of models within folders_**  
+    The folder structure doesn't give us hints for where the transformation flows start and end, which can result in extended onboarding 
+    and dev time.
 
-      **Code**
-      - **_No coding conventions for yml_**  
-        The sources are specified in upper and lower case - as we add more sources, it can be tedious to remember how the sources are cased 
-        in order to utilize them.
+    - **_No way to identify data sets consumed by stakeholders_**  
+    Managing permission sets and understanding the points at which data sets should be open to the rest of the org will be time-consuming.
+    It also opens more space for making human errors, such as assigning permissions to the wrong data sets or changing data sets you 
+    didn't think were being used by stakeholders.
 
-      - **_No separation of business logic vs. consumption logic_** 
-        Solid business logic will need to be changed less frequently than logic used to create a specific report.
-        We won't be able to reuse or business logic with these two things intertwined, which means we'll end up having more models, 
-        duplicated work, and possibly mismatches in how the data is being transformed. It can also affect database processing, ease of
-        development, and comprehension of the data ecosystem when onboarding.
+    - **_One file for all sources_**  
+    As our project scales, data sources may become cumbersome to find and maintain.
 
-      - **_No documentation or tests_**  
-        We can't verify our data quality without tests, which in results in untrustworthy data.
+    - **_No layering concepts_**  
+    Without purposeful layers, our developer's work becomes harder to maintain - there isn't anything flagging whether a model's purpose 
+    is to clean data, utilize a step towards the end result, or to be consumed by stakeholders.
 
-      - **_No coding conventions for SQL_**   
-        There is no structure within the model files - logic is nested within other pieces of logic (making it hard to troubleshoot) and fields 
-        don't have a standard naming convention which can cause mistakes when learning about what certain pieces of data are.
-  </details>
+    **Code**
+    - **_No coding conventions for yml_**  
+    The sources are specified in upper and lower case - as we add more sources, it can be tedious to remember how the sources are cased 
+    in order to utilize them.
+
+    - **_No separation of business logic vs. consumption logic_** 
+    Solid business logic will need to be changed less frequently than logic used to create a specific report.
+    We won't be able to reuse or business logic with these two things intertwined, which means we'll end up having more models, 
+    duplicated work, and possibly mismatches in how the data is being transformed. It can also affect database processing, ease of
+    development, and comprehension of the data ecosystem when onboarding.
+
+    - **_No documentation or tests_**  
+    We can't verify our data quality without tests, which in results in untrustworthy data.
+
+    - **_No coding conventions for SQL_**   
+    There is no structure within the model files - logic is nested within other pieces of logic (making it hard to troubleshoot) and fields 
+    don't have a standard naming convention which can cause mistakes when learning about what certain pieces of data are.
+</details>
 
 ---
+
+### Unit 2: Drilling Down  
+📙 
 
 2. **Pick one data flow to inspect**  
    - [ ] Focus in on the `+EUR_LOWCOST_BRASS_SUPPLIERS+` flow.  
