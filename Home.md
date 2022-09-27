@@ -10,6 +10,6 @@ While the Refactoring course focuses on migrating code from one system to anothe
 This workshop consists of three parts:  
 :orange_book: Part 1: [Inspection and Identification](https://github.com/dbt-labs/coalesce-22-inherited-project-refactoring-workshop/wiki/1.-Inspection-and-Identification)  
 :green_book: Part 2: [Planning and Mapping](https://github.com/dbt-labs/coalesce-22-inherited-project-refactoring-workshop/wiki/2.-Planning-and-Mapping)  
-:blue_book: Part 3: [Tooling and Refinement](#bluebook-lesson-3-tooling-and-refinement)  
+:blue_book: Part 3: [Tooling and Refinement](https://github.com/dbt-labs/coalesce-22-inherited-project-refactoring-workshop/wiki/3.-Tooling-and-Refinement)  
 
-Are you ready? [Let's dive in](https://github.com/dbt-labs/coalesce-22-inherited-project-refactoring-workshop/wiki/Lesson-1-.-Inspection-and-Identification)!
+Are you ready? [Let's dive in](https://github.com/dbt-labs/coalesce-22-inherited-project-refactoring-workshop/wiki/1.-Inspection-and-Identification)!
