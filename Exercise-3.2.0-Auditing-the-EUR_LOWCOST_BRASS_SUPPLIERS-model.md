@@ -1,4 +1,5 @@
-- :cloud: dbt Cloud
+### dbt Cloud
+  - [ ] Check out the `example/auditing` branch.
   - [ ] From the IDE, navigate into the `_resources/auditing_code/exercise_1` folder.
   - [ ] Open the `audit_compare_relations__eu_lowcost_brass_suppliers.sql` file.
   - [ ] Hit `Preview`. 
@@ -13,8 +14,9 @@
       - `/models/reports/report__eu_lowcost_brass_suppliers_size_15`
     - You can hit the `Compile` button on the auditing code to see what the underlying query of the `audit_helper` function is trying to do.
 
-- :rock: dbt Core
-  - [ ] From the IDE, navigate into the `_resources/auditing_code/exercise_1` folder.
+### dbt Core
+  - [ ] Check out the `example/auditing` branch.
+  - [ ] From your text editor, navigate into the `_resources/auditing_code/exercise_1` folder.
   - [ ] Move the `audit_compare_relations__eu_lowcost_brass_suppliers.sql` file to the `/analyses` folder.
   - [ ] Run `dbt compile`.
   - [ ] From the `/target/compiled/analyses` folder, open the `audit_compare_relations__eu_lowcost_brass_suppliers.sql` file.
