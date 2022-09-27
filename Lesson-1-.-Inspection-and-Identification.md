@@ -19,9 +19,9 @@ This will be essential knowledge to create our roadmap!
 
 ## Walkthrough
 
-:orange_book: Lesson 1 . Inspection and Identification
+:orange_book: Ready to go? 
 
-**1. Spin up the documentation**
+1. **Spin up the documentation**
    - [ ] [Generate the documentation](https://docs.getdbt.com/docs/building-a-dbt-project/documentation) for the main branch  
    - [ ] Open the [DAG](https://docs.getdbt.com/docs/building-a-dbt-project/documentation#navigating-the-documentation-site) viewer using the icon in the lower right hand corner of the documentation site.
    - [ ] Inspect the DAG and code for inefficient practices at a high level:  
@@ -102,7 +102,7 @@ This will be essential knowledge to create our roadmap!
 
 ---
 
-**2. Pick one data flow to inspect**  
+2. **Pick one data flow to inspect**  
    - [ ] Focus in on the `+EUR_LOWCOST_BRASS_SUPPLIERS+` flow.  
      - [ ] Type `+EUR_LOWCOST_BRASS_SUPPLIERS+` into the `--select` pane located at the bottom of the DAG viewer
      - [ ] Hit `enter` or click `Update Graph`  
@@ -155,7 +155,7 @@ This will be essential knowledge to create our roadmap!
 
 ---
 
-**3. Model Code Deep Dive**
+3. **Model Code Deep Dive**
    - [ ] Inspect the code for the following models:
      - `min_supply_cost`
      - `EUR_LOWCOST_BRASS_SUPPLIERS`
