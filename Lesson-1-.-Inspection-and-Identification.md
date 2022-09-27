@@ -34,66 +34,63 @@ We want to gain an understanding of important focal points for our refactor. In 
 &nbsp;
 
 <details> 
-    <summary> ✅ Example Answer (:mage: No peeking until you do the exercise!) </summary>
+  <summary> ✅ Example Notes (🧙 No peeking until you finish the unit!) </summary>
 
-    &nbsp;
+  &nbsp;
 
-    The following is an example of the findings you may have discovered during
-    your overview of the project!
+  Example notes from the exercises in this unit:
 
-    ### Findings 
-    ---
-    **DAG**
-    - **_Direct joins from sources_**   
+  **DAG**
+  - **_Direct joins from sources_**   
     Joining directly from the source makes it easier to make unintended changes of fundamental data sets.  
 
-    - **_Rejoining of upstream concepts_**  
+  - **_Rejoining of upstream concepts_**  
     At one point in the DAG, we have all the data we need. We could see if we can make all the selections and calculations we need at the 
     first instance of those joins, which would lessen the need for additional joins. This would help free up compute resources.
 
-    - **_Ending nodes which jump off of sources_**  
+  - **_Ending nodes which jump off of sources_**  
     If we create a model to standardize our data source, we can reduce tedious maintenance overhead when the data sources change.
 
-    - **_Repeated joins_**  
+  - **_Repeated joins_**  
     This is typically unnecessary - creating one model which conducts the join and reusing the result set created modularization in our 
     project (making it less complicated), and can be optimized to reduce the load on our compute resources.
     
-    **Folder and File Tree**
-    - **_No standard naming conventions_**  
+  **Folder and File Tree**
+  - **_No standard naming conventions_**  
     Onboarding employees won't get any structural information from the file names or folder structure alone. It can be equally hard to use
     and gather information from while developing.
 
-    - **_Limited organization of models within folders_**  
+  - **_Limited organization of models within folders_**  
     The folder structure doesn't give us hints for where the transformation flows start and end, which can result in extended onboarding 
     and dev time.
 
-    - **_No way to identify data sets consumed by stakeholders_**  
+  - **_No way to identify data sets consumed by stakeholders_**  
     Managing permission sets and understanding the points at which data sets should be open to the rest of the org will be time-consuming.
     It also opens more space for making human errors, such as assigning permissions to the wrong data sets or changing data sets you 
     didn't think were being used by stakeholders.
 
-    - **_One file for all sources_**  
+  - **_One file for all sources_**  
     As our project scales, data sources may become cumbersome to find and maintain.
 
-    - **_No layering concepts_**  
+  - **_No layering concepts_**  
     Without purposeful layers, our developer's work becomes harder to maintain - there isn't anything flagging whether a model's purpose 
     is to clean data, utilize a step towards the end result, or to be consumed by stakeholders.
 
-    **Code**
-    - **_No coding conventions for yml_**  
+  **Code**
+  - **_No coding conventions for yml_**  
     The sources are specified in upper and lower case - as we add more sources, it can be tedious to remember how the sources are cased 
     in order to utilize them.
 
-    - **_No separation of business logic vs. consumption logic_** 
+  - **_No separation of business logic vs. consumption logic_** 
     Solid business logic will need to be changed less frequently than logic used to create a specific report.
     We won't be able to reuse or business logic with these two things intertwined, which means we'll end up having more models, 
     duplicated work, and possibly mismatches in how the data is being transformed. It can also affect database processing, ease of
     development, and comprehension of the data ecosystem when onboarding.
 
-    - **_No documentation or tests_**  
+  - **_No documentation or tests_**  
     We can't verify our data quality without tests, which in results in untrustworthy data.
 
-    - **_No coding conventions for SQL_**   
+  - **_No coding conventions for SQL_**   
     There is no structure within the model files - logic is nested within other pieces of logic (making it hard to troubleshoot) and fields 
     don't have a standard naming convention which can cause mistakes when learning about what certain pieces of data are.
 </details>
@@ -107,111 +104,114 @@ Now we're going to focus in on one flow of data - we want to choose a small chun
 - [ ] Type `+EUR_LOWCOST_BRASS_SUPPLIERS+` into the `--select` pane located at the bottom of the DAG viewer
       - Hit `enter` or click `Update Graph`  
 - [ ] Record your answer the following questions:
-      - ❓ Which underlying data sets do we need to recreate this flow?
-      - ❓ What is the main data entity / idea that is being modeled?
-      - ❓ Which points from the dbt Project Evaluator README jump out at you?
-      - Inspect the `min_supply_cost` model:
-        - ❓ What are some ways you could accomplish how this is used in fewer models?
-        - ❓ Is the logic in the model complex? Does it warrant being a separate model?
-        - ❓ Is this model used by more than one model?
-      - ❓ Why does the `UK_Lowcost_Brass_Suppliers` model join in `supplier` data when it is already used in it's dependency
+  - ❓ Which underlying data sets do we need to recreate this flow?
+  - ❓ What is the main data entity / idea that is being modeled?
+  - ❓ Which points from the dbt Project Evaluator README jump out at you?
+  - Inspect the `min_supply_cost` model:
+    - ❓ What are some ways you could accomplish how this is used in fewer models?
+    - ❓ Is the logic in the model complex? Does it warrant being a separate model?
+    - ❓ Is this model used by more than one model?
+    - ❓ Why does the `UK_Lowcost_Brass_Suppliers` model join in `supplier` data when it is already used in it's dependency
        `EUR_LOWCOST_BRASS_SUPPPLIERS`?
-      - ❓ Could we create one model which aupply enough data to create both the `EUR` and `UK` models? Why or why not?
+    - ❓ Could we create one model which aupply enough data to create both the `EUR` and `UK` models? Why or why not?
     
 &nbsp;
      
 <details>
-      <summary> ✅ Example Answer (:mage: No peeking until you do the exercise!) </summary>
+  <summary> ✅ Example Answer (🧙 No peeking until you finish the unit!) </summary>
 
-      &nbsp;
+  &nbsp;
 
-      The following is an example of answers to these questions. Your opinions 
-      may differ, and that's okay! :heart:
+  Examples answers for the questions asked in this unit:
 
-      ### Questions
-      - **_:question: Which underlying data sets do we need to recreate this flow?_**  
-        `tpch_sf1.nation`, `tpch_sf1.region`, `tpch_sf1.part`, `tpch_sf1.partsupp`, `tpch_sf1.supplier`
+  - **_:question: Which underlying data sets do we need to recreate this flow?_**  
+    `tpch_sf1.nation`, `tpch_sf1.region`, `tpch_sf1.part`, `tpch_sf1.partsupp`, `tpch_sf1.supplier`
 
-      - **_:question: What is the main data entity / idea that is being modeled?_**  
-        Supplier parts
+  - **_:question: What is the main data entity / idea that is being modeled?_**  
+    Supplier parts
 
-      - **_:question: Which points from the dbt Project Evaluator README jump out at you?_**  
-        There is a lot of the same joins happening. We could conduct a training to brush up their skills on modular coding!
+  - **_:question: Which points from the dbt Project Evaluator README jump out at you?_**  
+    There is a lot of the same joins happening. We could conduct a training to brush up their skills on modular coding!
 
-      - **_`min_supply_cost`_**: 
-        - **_:question: What are some ways you could accomplish how this is used in fewer models?_**  
-          A window function would allow us to do this for all regions and compare costs on the same result set. Alternatively, a CTE within the model that uses it would allow us to remove this one.
-        - **_:question: Is the logic in the model complex?_**  
-          The model is just getting the lowest cost found per part in a specific region. This is a simple calculation that probably should be done for all regions as our needs grow. It's is not complex, so it probably doesn't need to be it's own model.
-        - **_:question: Is this model used by more than one model?_**  
-          No
+  - **_`min_supply_cost`_**: 
+    - **_:question: What are some ways you could accomplish how this is used in fewer models?_**  
+      A window function would allow us to do this for all regions and compare costs on the same result set. Alternatively, a CTE within the 
+      model that uses it would allow us to remove this one.
 
-      - **_:question: Why does the `UK_Lowcost_Brass_Suppliers` model join in `supplier` data when it is already used in it's dependency `EUR_LOWCOST_BRASS_SUPPPLIERS`?_**  
-        It looks like it needed the field `availqty`, but it was not made available for one reason or another in the `EUR` model.
+    - **_:question: Is the logic in the model complex?_**  
+      The model is just getting the lowest cost found per part in a specific region. This is a simple calculation that probably should be done 
+      for all regions as our needs grow. It's is not complex, so it probably doesn't need to be it's own model.
 
-      - **_:question: Could we create one model which aupply enough data to create both the `EUR` and `UK` models? Why or why not?_**  
-        I think so! Both `UK` and `EUR` models have a commonality; they both use the main idea supplier parts. We should be able to make this data set and then filter easily for each model based on their needs.
+    - **_:question: Is this model used by more than one model?_**  
+      No
+
+  - **_:question: Why does the `UK_Lowcost_Brass_Suppliers` model join in `supplier` data when it is already used in it's dependency 
+    `EUR_LOWCOST_BRASS_SUPPPLIERS`?_**  
+    It looks like it needed the field `availqty`, but it was not made available for one reason or another in the `EUR` model.
+
+  - **_:question: Could we create one model which aupply enough data to create both the `EUR` and `UK` models? Why or why not?_**  
+    I think so! Both `UK` and `EUR` models have a commonality; they both use the main idea supplier parts. We should be able to make this 
+    data set and then filter easily for each model based on their needs.
 </details>
 
 ---
 
-3. **Model Code Deep Dive**
-   - [ ] Inspect the code for the following models:
-     - `min_supply_cost`
-     - `EUR_LOWCOST_BRASS_SUPPLIERS`
-     - `UK_Lowcost_Brass_Suppliers`
-   - [ ] Think about your answers for the following questions:
-     - :question: What types of joins are happening? 
-     - :question: Do those joins allow for flexible usage of the result set?
-     - :question: Which filters are being used? 
-     - :question: Are the filters representative of what our org cares about, or are they reflective of a slice of what our org cares about?
-   - [ ] 🧙 TIME FOR DECLUTTERING! 🪄 
-     - In your copy of the [Decluttering Exercise](https://whimsical.com/decluttering-excercise-SMjRqnbuoMM2yPypsMrwzx), the logic found in
-       our flow's joins and filters have been added. 
-     - You have two spaces: **Solid Business Logic** and **Business Intelligence Logic**. 
-     - Move the pieces of logic to their appropriate spaces.
+### Unit 3: Model Usage Deep Dive  
+- [ ] Inspect the code for the following models:
+  - `min_supply_cost`
+  - `EUR_LOWCOST_BRASS_SUPPLIERS`
+  - `UK_Lowcost_Brass_Suppliers`
+- [ ] Think about your answers for the following questions:
+  - ❓ What types of joins are happening? 
+  - ❓ Do those joins allow for flexible usage of the result set?
+  - ❓ Which filters are being used? 
+  - ❓ Are the filters representative of what our org cares about, or are they reflective of a slice of what our org cares about?
 
-     &nbsp;
+🧙 TIME FOR DECLUTTERING! 🪄 
+In your copy of the decluttering exercise, the logic found in our flow's joins and filters have been added. You have two spaces: **Solid Business Logic** and **Business Intelligence Logic**. Move the pieces of logic to their appropriate spaces.
 
-     <details>
-       <summary> ✅ Example Answer (:mage: No peeking until you do the exercise!) </summary>
+- [ ] If you haven't already, copy the [decluttering exercise](https://whimsical.com/decluttering-excercise-SMjRqnbuoMM2yPypsMrwzx)
+- [ ] Move each piece of logic to the areas you think they fit most.
+
+&nbsp;
+
+<details>
+  <summary> ✅ Example Answer (🧙 No peeking until you finish the unit!) </summary>
      
-        &nbsp;
+  &nbsp;
 
-        The following is an example of answers for the questions and exercise:
+  Example answers for the questions in this unit:
 
-        ### Questions
-        - :question: What types of joins are happening?  
-        It looks like there are inner joins happening.
+  - ❓ What types of joins are happening?  
+    It looks like there are inner joins happening.
 
-        - :question: Do those joins allow for flexible usage of the result set?  
-          The joins limit the data set to only records found in both tables.
+  - ❓ Do those joins allow for flexible usage of the result set?  
+    The joins limit the data set to only records found in both tables.
 
-        - :question: Which filters are being used?  
-          There are filters to match up rows and filters for locations and part sizes
+  - ❓ Which filters are being used?  
+    There are filters to match up rows and filters for locations and part sizes
 
-        - :question: Are the filters representative of what our org cares about, or are they reflective of a slice of what our org cares about?  
-          Some of the filters are things our entire organization cares about, like how pieces of data should come together. Some pieces such as
-          location and part size could be changed for other reporting needs, which makes the ending products less flexible in their usage. 
+  - ❓ Are the filters representative of what our org cares about, or are they reflective of a slice of what our org cares about?  
+    Some of the filters are things our entire organization cares about, like how pieces of data should come together. Some pieces such as 
+    location and part size could be changed for other reporting needs, which makes the ending products less flexible in their usage. 
 
-        ### Decluttering Exercise  
-        **Solid Business Logic**  
-        - `p_partkey = ps_partkey`
-        - `s_suppkey = ps_suppkey`
-        - `s_nationkey = n_nationkey`
-        - `n_regionkey = r_regionkey`
-        - `where part supplier cost is equal to the lowest in region`  
-          (Maybe?) This could be made into solid business logic, but as a flag rather than a filter.
+  Example answers for the decluttering exercise found in this unit:
+  **Solid Business Logic**  
+  - `p_partkey = ps_partkey`
+  - `s_suppkey = ps_suppkey`
+  - `s_nationkey = n_nationkey`
+  - `n_regionkey = r_regionkey`
+  - `where part supplier cost is equal to the lowest in region`  
+     (Maybe?) This could be made into solid business logic, but as a flag rather than a filter.
 
-        **Business Intelligence Logic**  
-        - `p_size = 15`
-        - `p_type LIKE '%BRASS'`
-        - `r_name = 'EUROPE'`
-        - `n_name = 'UNITED KINGDOM'`
-        - `where part supplier cost is equal to the lowest in region`  
-          In reference to the same entry in the business logic section, this would exist at the BI layer, but the work to get it could be made
-          easier from the business logic layer.
-     </details>
+  **Business Intelligence Logic**  
+  - `p_size = 15`
+  - `p_type LIKE '%BRASS'`
+  - `r_name = 'EUROPE'`
+  - `n_name = 'UNITED KINGDOM'`
+  - `where part supplier cost is equal to the lowest in region`  
+     This would exist at the BI layer, but the work to get a flag on cost could be made easier from the business logic side.
+</details>
 
-# :mage: You're really good at this! :triumph: 
-You're ready for the next lesson. Off you go! :honeybee:
+## 🎉 Success!
+🧙 You're really good at this! 😤 You're ready for the next lesson. Off you go! 🐝 
