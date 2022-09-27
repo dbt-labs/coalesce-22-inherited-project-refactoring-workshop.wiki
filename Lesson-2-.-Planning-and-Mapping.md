@@ -22,7 +22,7 @@ We're going to hop in to diagramming to get the juices flowing! Use the diagram 
   - (Optional) Use grey to represent the reports which consume the data products.
 
 <details>
-  <summary> Example notes from Lesson 1 </summary>
+  <summary> 🗒️ Example notes from Lesson 1 </summary>
 
   These are the things that we want to keep in mind as we're building out our new DAG. Some of these ideas won't be visible until we get our 
   hands in the code, but we can start by laying out our ideas. The goal is to have a map for our refactor - even though the path we actually 
