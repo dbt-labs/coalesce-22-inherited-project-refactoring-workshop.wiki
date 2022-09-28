@@ -23,7 +23,7 @@
       /models/reports/report__eu_lowcost_brass_suppliers_size_15
       ```
     - You can hit the `Compile` button on the auditing code to see what the underlying query of the `audit_helper` function is trying to do.
-  - [ ] When you're done, scroll to the bottom of this page to see if you're correct!
+  - [ ] Scroll to the bottom of this page to see if you've identified the issue correctly!
 
 ### dbt Core Instructions
   - [ ] Check out the `example/auditing` branch.
@@ -43,8 +43,8 @@
       /models/reports/report__eu_lowcost_brass_suppliers_size_15
       ```
     - Check out the compiled code to see what the underlying query of the `audit_helper` function is trying to do.
-  - [ ] Move the `audit_compare_relations__eu_lowcost_brass_suppliers.sql` file back to the `/_resources/audit_code/exercise_2` folder.
-  - [ ] When you're done, scroll to the bottom of this page to see if you're correct!
+  - [ ] Move the `audit_compare_relations__eu_lowcost_brass_suppliers.sql` file from `analyses` back to the `exercise_1` folder.
+  - [ ] Scroll to the bottom of this page to see if you've identified the issue correctly!
 
 &nbsp;
 
