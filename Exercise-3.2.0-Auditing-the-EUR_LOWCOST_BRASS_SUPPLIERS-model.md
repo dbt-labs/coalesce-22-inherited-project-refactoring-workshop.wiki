@@ -18,10 +18,12 @@
     ```
   - [ ] Figure out what the issue is. Hints:
     - The issue has something to do with these models:
-      - `/models/suppliers/EUR_LOWCOST_BRASS_SUPPLIERS`
-      - `/models/reports/report__eu_lowcost_brass_suppliers_size_15`
+      ```bash
+      /models/suppliers/EUR_LOWCOST_BRASS_SUPPLIERS
+      /models/reports/report__eu_lowcost_brass_suppliers_size_15
+      ```
     - You can hit the `Compile` button on the auditing code to see what the underlying query of the `audit_helper` function is trying to do.
-  - [ ] When you're done, scroll to the bottom of this page to see the answer if you're interested.
+  - [ ] When you're done, scroll to the bottom of this page to see if you're correct!
 
 ### dbt Core Instructions
   - [ ] Check out the `example/auditing` branch.
@@ -35,11 +37,14 @@
     Unrecognized name: p_name; Did you mean part_name? at [92:5]
     ```
   - [ ] Figure out what the issue is. Hints:
-    - The issue has something to do with these models:
-      - `/models/suppliers/EUR_LOWCOST_BRASS_SUPPLIERS`
-      - `/models/reports/report__eu_lowcost_brass_suppliers_size_15`
+    - The issue has something to do with these models:  
+      ```bash
+      /models/suppliers/EUR_LOWCOST_BRASS_SUPPLIERS
+      /models/reports/report__eu_lowcost_brass_suppliers_size_15
+      ```
     - Check out the compiled code to see what the underlying query of the `audit_helper` function is trying to do.
-  - [ ] When you're done, scroll to the bottom of this page to see the answer if you're interested.
+  - [ ] Move the `audit_compare_relations__eu_lowcost_brass_suppliers.sql` file back to the `/_resources/audit_code/exercise_2` folder.
+  - [ ] When you're done, scroll to the bottom of this page to see if you're correct!
 
 &nbsp;
 
