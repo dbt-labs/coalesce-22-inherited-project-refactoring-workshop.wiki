@@ -21,9 +21,6 @@
   - [ ] Copy the code that was generated and paste it into the new `stg_tpch__suppliers.sql` model.
   - [ ] Save your changes.
 
-| :zap: 🧙 Now try it out with the rest of the sources - it's that easy! |
-|---|
-
 ### dbt Core
 We'll be using the [`generate_base_model` macro](https://github.com/dbt-labs/dbt-codegen/tree/0.8.0/#generate_base_model-source) from the package.
   - [ ] Navigate to the project to get prepared for developing.
