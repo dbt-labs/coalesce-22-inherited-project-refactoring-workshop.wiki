@@ -9,14 +9,27 @@
 ### dbt Cloud Instructions
   - [ ] Check out the `example/auditing` branch.
   - [ ] From the IDE, navigate into the `_resources/auditing_code/exercise_1` folder.
+  - [ ] Open the `audit_compare_relations__uk_lowcost_brass_suppliers.sql` file.
+  - [ ] Hit `Preview`. 
+  
+  |||
+  |-|-|
+  | 🧙  | Did you get 100%? Great! Looks like the UK model matches exactly. We've verified that one! |
+ 
   - [ ] Open the `audit_compare_relations__eu_lowcost_brass_suppliers.sql` file.
   - [ ] Hit `Preview`. 
-  - [ ] Uh Oh! Looks like we've encountered some issues. Scroll to the bottom of the log output. You should see this message:  
+
+  |||
+  |-|-|
+  | 🧙  | Uh oh! Looks like we've encountered an issue. |
+
+  - [ ] Scroll to the bottom of the log output. You should see this message:  
     ```bash
     Got an exception: Database Error
     Unrecognized name: p_name; Did you mean part_name? at [92:5]
     ```
-  - [ ] Figure out what the issue is. Hints:
+  - [ ] Figure out what the issue is.  
+    **Hints**:
     - The issue has something to do with these models:
       ```bash
       /models/suppliers/EUR_LOWCOST_BRASS_SUPPLIERS
@@ -28,15 +41,28 @@
 ### dbt Core Instructions
   - [ ] Check out the `example/auditing` branch.
   - [ ] From your text editor, navigate into the `_resources/auditing_code/exercise_1` folder.
-  - [ ] Move the `audit_compare_relations__eu_lowcost_brass_suppliers.sql` file to the `/analyses` folder.
+  - [ ] Move the two files from the exercise folder to the `/analyses` folder.
   - [ ] Run `dbt compile`.
+  - [ ] From the `/target/compiled/analyses` folder, open the `audit_compare_relations__uk_lowcost_brass_suppliers.sql` file.
+  - [ ] Copy and paste the compiled code into your SQL runner to preview the results.
+    
+    |||
+    |-|-|
+    | 🧙  | Did you get 100%? Great! Looks like the UK model matches exactly. We've verified that one! |
+  
   - [ ] From the `/target/compiled/analyses` folder, open the `audit_compare_relations__eu_lowcost_brass_suppliers.sql` file.
   - [ ] Copy and paste the compiled code into your SQL runner to preview the results.
-  - [ ] Uh Oh! Looks like we've an issue. Scroll to the bottom of the log output. You should see a similar message:  
+
+    |||
+    |-|-|
+    | 🧙  | Uh oh! Looks like we've encountered an issue. |
+
+  - [ ] Scroll to the bottom of the log output. You should see a similar message:  
     ```bash
     Unrecognized name: p_name; Did you mean part_name? at [92:5]
     ```
-  - [ ] Figure out what the issue is. Hints:
+  - [ ] Figure out what the issue is.  
+    **Hints**:
     - The issue has something to do with these models:  
       ```bash
       /models/suppliers/EUR_LOWCOST_BRASS_SUPPLIERS
