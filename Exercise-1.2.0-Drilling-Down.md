@@ -20,6 +20,9 @@
 
   &nbsp;
 
+  | Question Set: |
+  |---------------|
+
   - **_:question: Which underlying data sets do we need to recreate this flow?_**  
     `tpch_sf1.nation`, `tpch_sf1.region`, `tpch_sf1.part`, `tpch_sf1.partsupp`, `tpch_sf1.supplier`
 
