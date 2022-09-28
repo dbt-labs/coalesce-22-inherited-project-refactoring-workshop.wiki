@@ -38,8 +38,9 @@
 
 <details>
    <summary> ✅ What was the issue? Answer here! (🧙 No peeking until you complete this unit!) </summary>
+   
+   &nbsp;
 
-   The issue occurred because the two models being compared had different column names in their result sets. This is a great topic to explore 
-   - continue on to the next exercise to see how we can resolve this!
+   The issue occurred because the two models being compared had different column names in their result sets. This is a great topic to explore - continue on to the next exercise to see how we can resolve this!
 
 </details>
