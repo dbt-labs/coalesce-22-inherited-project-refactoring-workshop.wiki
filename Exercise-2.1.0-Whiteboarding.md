@@ -29,7 +29,9 @@ Start implementing better practices for naming and architecture that you may hav
 <details>
   <summary> ✅ Example DAG Idea (🧙 No peeking before completing this unit!) </summary>
 
-  You can see our refactor idea [here](https://whimsical.com/lesson-2-refactor-uk-lowcost-brass-suppliers-Uf2nNCWfkWFx2eMAPrJZy2)!
+  &nbsp;
+
+  You can check out Christine and Lauren's idea for the refactor [here](https://whimsical.com/lesson-2-refactor-uk-lowcost-brass-suppliers-Uf2nNCWfkWFx2eMAPrJZy2)!
 
 
 </details>
