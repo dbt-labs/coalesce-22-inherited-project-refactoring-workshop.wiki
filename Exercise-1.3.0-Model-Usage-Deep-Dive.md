@@ -17,7 +17,7 @@ In your copy of the decluttering exercise, the logic found in our flow's joins a
 &nbsp;
 
 <details>
-  <summary> ✅ Example Answer (🧙 No peeking until you finish the unit!) </summary>
+  <summary> ✅ Example Answers (🧙 No peeking until you finish the unit!) </summary>
      
   &nbsp;
 
@@ -36,7 +36,7 @@ In your copy of the decluttering exercise, the logic found in our flow's joins a
     Some of the filters are things our entire organization cares about, like how pieces of data should come together. Some pieces such as 
     location and part size could be changed for other reporting needs, which makes the ending products less flexible in their usage. 
 
-  Example answers for the decluttering exercise found in this unit:
+  Example answers for the decluttering exercise found in this unit:  
   **Solid Business Logic**  
   - `p_partkey = ps_partkey`
   - `s_suppkey = ps_suppkey`
