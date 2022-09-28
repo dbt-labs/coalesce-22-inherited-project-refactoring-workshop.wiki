@@ -1,11 +1,11 @@
-### Overview
+# Overview
 |||
 |-|-|
 | 🐱 | I think I'm getting this! But I'm still wondering if my plan will work - don't we need to consider the logic? |
 | 🧙 | Of course we do! Let's get a rough idea of what's going on in these models. |
 | 🐱 | Nice! I'm ready to poke around to see what I'll find. 🕵️ |
 
-### Instructions
+# Instructions
 - [ ] Inspect the code for the following models:
   - `min_supply_cost`
   - `EUR_LOWCOST_BRASS_SUPPLIERS`
