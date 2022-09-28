@@ -1,3 +1,6 @@
+### Overview
+Sweet! It's time to audit our newly refactored models against our old models to make sure they're 100% correct.
+
 ### dbt Cloud
   - [ ] Check out the `example/auditing` branch.
   - [ ] From the IDE, navigate into the `_resources/auditing_code/exercise_1` folder.
