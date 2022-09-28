@@ -81,5 +81,5 @@
 |||
 |-|-|
 | 🐱 | I did it! |
-| 🧙 | Sweet! This exercise was pretty straightforward, but there many times where the distinction between solid business logic and more volatile logic isn't clear. Going forward, remember this: solid business logic contains transformations and relations which don't change often and should be scope with the rest of the team. Business intelligence logic is more volatile in nature and caters to a specific need for analysis at certain points in time.  |
+| 🧙 | Sweet! This exercise was pretty straightforward, but there many times where the distinction between solid business logic and more volatile logic isn't clear. Going forward, remember this: solid business logic contains transformations and relations which don't change often and should be scoped with the rest of the data team. Business intelligence logic is more volatile in nature and caters to a specific need for analysis at certain points in time.  |
 | 🐱 | I can't wait to get these two ideas separated. It'll make things much easier for scoping out and assigning work! |
