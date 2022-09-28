@@ -6,7 +6,7 @@
 | 🧙 | There's two other mages in the country who provide training for it. [Here's](https://github.com/dbt-labs/dbt-package-workshop) where you can find their workshop! |
 | 🧙 | Since it looks like you've already got a general idea of how to use it, let's build up those muscles! |
 
-## dbt Cloud Instructions
+# dbt Cloud Instructions
   - [ ] Check out the `example/auditing` branch.
   - [ ] From the IDE, navigate into the `_resources/auditing_code/exercise_1` folder.
   - [ ] Open the `audit_compare_relations__uk_lowcost_brass_suppliers.sql` file.
@@ -38,7 +38,7 @@
     - You can hit the `Compile` button on the auditing code to see what the underlying query of the `audit_helper` function is trying to do.
   - [ ] Scroll to the bottom of this page to see if you've identified the issue correctly!
 
-## dbt Core Instructions
+# dbt Core Instructions
   - [ ] Check out the `example/auditing` branch.
   - [ ] From your text editor, navigate into the `_resources/auditing_code/exercise_1` folder.
   - [ ] Move the two files from the exercise folder to the `/analyses` folder.
