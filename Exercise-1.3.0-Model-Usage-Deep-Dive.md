@@ -1,3 +1,11 @@
+### Overview
+|||
+|-|-|
+| 🐱 | I think I'm getting this! But I'm still wondering if my plan will work - don't we need to consider the logic? |
+| 🧙 | Of course we do! Let's get a rough idea of what's going on in these models. |
+| 🐱 | Nice! I'm ready to poke around to see what I'll find. 🕵️ |
+
+### Instructions
 - [ ] Inspect the code for the following models:
   - `min_supply_cost`
   - `EUR_LOWCOST_BRASS_SUPPLIERS`
@@ -9,9 +17,20 @@
   - ❓ Are the filters representative of what our org cares about, or are they reflective of a slice of what our org cares about?
 
 🧙 TIME FOR DECLUTTERING! 🪄 
-In your copy of the decluttering exercise, the logic found in our flow's joins and filters have been added. You have two spaces: **Solid Business Logic** and **Business Intelligence Logic**. Move the pieces of logic to their appropriate spaces.
+|||
+|-|-|
+| 🐱 | Alright, I looked around... what exactly am I looking for? 😅 |
+| 🧙 | It's always good to get a general idea of what the models are doing, but we should focus mainly on how the data sets relate and how they're being consumed. We may touch lightly on the actual transformations happening - that can inform of us what we *can* do. |
+| 🧙 | [Here's an exercise](https://whimsical.com/template-decluttering-exercise-DsL7x9VgdNgLKi5ujBtVM4) that will help you in decluttering those findings! |
 
 - [ ] If you haven't already, copy the [decluttering exercise](https://whimsical.com/template-decluttering-exercise-DsL7x9VgdNgLKi5ujBtVM4)
+
+In your copy of the decluttering exercise, the logic for how our data relates and is consumed have been added.  
+
+You have two spaces:  
+- Solid Business Logic
+- Business Intelligence Logic  
+
 - [ ] Move each piece of logic to the areas you think they fit most.
 
 &nbsp;
@@ -56,3 +75,9 @@ In your copy of the decluttering exercise, the logic found in our flow's joins a
   - `where part supplier cost is equal to the lowest in region`  
      This would exist at the BI layer, but the work to get a flag on cost could be made easier from the business logic side.
 </details>
+
+|||
+|-|-|
+| 🐱 | I did it! |
+| 🧙 | Sweet! This exercise was pretty straightforward, but there many times where the distinction between solid business logic and more volatile logic isn't clear. Going forward, remember this: solid business logic contains transformations and relations which don't change often and should be scope with the rest of the team. Business intelligence logic is more volatile in nature and caters to a specific need for analysis at certain points in time.  |
+| 🐱 | I can't wait to get these two ideas separated. It'll make things much easier for scoping out and assigning work! |
