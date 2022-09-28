@@ -30,13 +30,28 @@ The [`compare_queries` macro](https://github.com/dbt-labs/dbt-audit-helper/tree/
 - [ ] Run `dbt compile`.
 - [ ] Copy the code from the `/target/compiled/analyses/audit_compare_queries__eu_lowcost_brass_suppliers.sql` file.
 - [ ] Run the query in your query runner.
-- [ ] Success! You should have gotten a 100% Match. Continue on to Method 2.
+- [ ] Success! You should have gotten a 100% Match. 
+- [ ] Move the `audit_compare_relations__eu_lowcost_brass_suppliers.sql` file back to the `/_resources/audit_code/exercise_2` folder and continue on to Method 2.
 
 ### Method 2: Renaming at the Consumption Layer
 We saw in the previous method that we can use `audit_helper` to temporarily help us. However, we still need to be considerate of what our overhead will be if the materialized reports don't match up 100% at the time we switch data sets. A better way to solve this is to rename at the consumption layer. This may be in your BI tool, or, if you keep reports in dbt maybe it's at the reporting layer.
 
 - [ ] Navigate to the `_resources/auditing_code/exercise_3` folder. 
-- [ ] Open the `report__eu_lowcost_brass_suppliers_size_15.sql` file and copy the code.
-- [ ] 
+- [ ] Open the `report__eu_lowcost_brass_suppliers_size_15.sql` file.
+- [ ] Inspect the code in the `/models/reports/report__eu_lowcost_brass_suppliers_size_15.sql` model and compare it with the file in the exercise folder.
+
+|||
+|-|-|
+| 🧙 | Notice in the exercise code how an ending CTE takes care of the renaming for reporting - this is a great method which helps keep names that are useful in development separate from the names chosen for reporting reasons. This provides stability in the development workflow - as we spoke about in our previous lessons about separations that should be made between standard business logic vs. business intelligence logic, the same should happen for column naming. Nice names can be hard to work with and can change frequently based on how something is being understood in a report, which leads to more volatility. Because of this, it's best to push any non-standard naming as far as you can toward the consumption layer. |
+- [ ] Replace the code in the `report__eu_lowcost_brass_suppliers_size_15` model under `/reports` with the code from the file in the 
+  `/exercise_3` folder.
+- [ ] Re-run your model by executing `dbt run -s report__eu_lowcost_brass_suppliers_size_15` - This is important because `audit_helper` is 
+  going to run the auditing on what exists in the warehouse.  
+
+  ℹ️ It's also equally important to run both the old and new models at the same time if your underlying data is frequently changing - running 
+  them at the same time will ensure the audit is performed on the same data at the same point in time. The command looks something like this:  
+  `dbt run -s +report_eu_lowcost_brass_suppliers_size_15 +EUR_LOWCOST_BRASS_SUPPLIERS`
+- [ ] Retry running the audit from [Exercise 3.2.0](https://github.com/dbt-labs/coalesce-22-inherited-project-refactoring-workshop/wiki/Exercise-3.2.0-Auditing-the-EUR_LOWCOST_BRASS_SUPPLIERS-model).
+- [ ]  
 
 
