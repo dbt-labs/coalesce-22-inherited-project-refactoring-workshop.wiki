@@ -1,3 +1,13 @@
+### Overview
+|||
+|-|-|
+| 🐱 | This is such a messy project - I don't even know where to begin. |
+| 🧙 | Let's take a look at the project and gather some ideas! |
+| 🐱 | Hokay. ;_; |
+| 🧙 | Don't worry - with my guidance, the dbt Project Evaluator README, and the dbt Labs Style Guide we'll be able to come up with something in no time! |
+
+
+### Instructions
   - [ ] [Generate the documentation](https://docs.getdbt.com/docs/building-a-dbt-project/documentation) for the main branch  
   - [ ] Open the [DAG](https://docs.getdbt.com/docs/building-a-dbt-project/documentation#navigating-the-documentation-site) viewer using the 
       icon in the lower right hand corner of the documentation site.
