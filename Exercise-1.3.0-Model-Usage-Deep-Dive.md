@@ -25,11 +25,11 @@
 
 - [ ] If you haven't already, copy the [decluttering exercise](https://whimsical.com/template-decluttering-exercise-DsL7x9VgdNgLKi5ujBtVM4)
 
-In your copy of the decluttering exercise, the logic for how our data relates and is consumed have been added.  
+  In your copy of the decluttering exercise, the logic for how our data relates and is consumed have been added.  
 
-You have two spaces:  
-- Solid Business Logic
-- Business Intelligence Logic  
+  You have two spaces:  
+  - Solid Business Logic
+  - Business Intelligence Logic  
 
 - [ ] Move each piece of logic to the areas you think they fit most.
 
@@ -75,6 +75,8 @@ You have two spaces:
   - `where part supplier cost is equal to the lowest in region`  
      This would exist at the BI layer, but the work to get a flag on cost could be made easier from the business logic side.
 </details>
+
+&nbsp;
 
 |||
 |-|-|
