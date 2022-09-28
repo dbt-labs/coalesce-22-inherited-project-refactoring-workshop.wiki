@@ -1,5 +1,5 @@
 ### Overview
-Sweet! It's time to audit our newly refactored models against our old models to make sure they're 100% correct.
+Sweet! It's time to audit our newly refactored models against our old models to make sure they're 100% correct. Follow the instructions below for your preferred development style. 
 
 ### dbt Cloud
   - [ ] Check out the `example/auditing` branch.
