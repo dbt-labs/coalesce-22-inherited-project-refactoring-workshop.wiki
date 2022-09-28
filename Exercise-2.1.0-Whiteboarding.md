@@ -1,16 +1,22 @@
-Start implementing better practices for naming and architecture that you may have flagged in your notes from Lesson 1 as you work through the following:
-  - [ ] Create your first layer of models - one model for each source node.  
-  - [ ] Create a node which will be our ending data product. In Lesson 1 we identified this data entity represents parts and their suppliers. 
-    Be sure to name it accordingly.
-  - [ ] Create the nodes which will consume our ending data product in order to reproduce the results necessary for stakeholders.
-  - [ ] If you haven't already, link up your dependencies!
+|||
+|-|-|
+| 🐱 | Okay, we've got all these ideas. Now what? |
+| 🧙 | Now we're going to take our ideas and put them on paper! This will provide a chance for our inner-selves to speak to our outer-selves about the real plan. It also gives our team the chance to visualize the idea and create meaningful conversation around it. |
+| 🧙 | Here's [a template](https://whimsical.com/template-diagramming-exercise-Lpfs9DUN3E9oL4nB9GsVjz) to help you out with the following exercise! |
+| 🐱 | Awwww yeah! |
+
+Start implementing better practices for naming and architecture that you flagged in your notes from Lesson 1 as you work through the following exercise. These are the things that we want to keep in mind as we're building out our new DAG - some of the ideas won't be visible until we start working with the code, but we can start by laying out our ideas. The goal is to have a map for our refactor - the path we **actually** take may vary a little, but with our plan we'll be going in the same general direction with all the right stops.
+
+- [ ] Create your first layer of models - one model for each source node.  
+- [ ] Create a node which will be our ending data product. In Lesson 1 we identified this data entity represents parts and their suppliers. 
+  Be sure to name it accordingly.
+- [ ] Create the nodes which will consume our ending data product in order to reproduce the results necessary for stakeholders.
+- [ ] If you haven't already, link up your dependencies!
 
 <details>
   <summary> 🗒️ Example notes from Lesson 1 </summary>
 
-  These are the things that we want to keep in mind as we're building out our new DAG. Some of these ideas won't be visible until we get our 
-  hands in the code, but we can start by laying out our ideas. The goal is to have a map for our refactor - even though the path we actually 
-  take may vary a little, we'll be going in the same general direction with all the right stops.
+
 
   | Lesson 1 Note Summary ||
   |---------------------|-------|
