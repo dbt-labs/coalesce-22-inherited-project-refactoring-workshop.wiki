@@ -13,6 +13,8 @@
       - `/models/suppliers/EUR_LOWCOST_BRASS_SUPPLIERS`
       - `/models/reports/report__eu_lowcost_brass_suppliers_size_15`
     - You can hit the `Compile` button on the auditing code to see what the underlying query of the `audit_helper` function is trying to do.
+  - [ ] When you're done, scroll to the bottom of this page to see the answer if you're interested.
+
 
 ### dbt Core
   - [ ] Check out the `example/auditing` branch.
@@ -30,6 +32,7 @@
       - `/models/suppliers/EUR_LOWCOST_BRASS_SUPPLIERS`
       - `/models/reports/report__eu_lowcost_brass_suppliers_size_15`
     - Check out the compiled code to see what the underlying query of the `audit_helper` function is trying to do.
+  - [ ] When you're done, scroll to the bottom of this page to see the answer if you're interested.
 
 &nbsp;
 
