@@ -21,7 +21,7 @@ In your copy of the decluttering exercise, the logic found in our flow's joins a
      
   &nbsp;
 
-  Example answers for the questions in this unit:
+  Question Set:
 
   - ❓ What types of joins are happening?  
     It looks like there are inner joins happening.
@@ -36,7 +36,8 @@ In your copy of the decluttering exercise, the logic found in our flow's joins a
     Some of the filters are things our entire organization cares about, like how pieces of data should come together. Some pieces such as 
     location and part size could be changed for other reporting needs, which makes the ending products less flexible in their usage. 
 
-  Example answers for the decluttering exercise found in this unit:  
+  Decluttering exercise:
+  
   **Solid Business Logic**  
   - `p_partkey = ps_partkey`
   - `s_suppkey = ps_suppkey`
