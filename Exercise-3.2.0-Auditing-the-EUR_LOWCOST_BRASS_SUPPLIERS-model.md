@@ -1,7 +1,10 @@
 ### Overview
-Sweet! It's time to audit our newly refactored models against our old models to make sure they're 100% correct. Follow the instructions below for your preferred development style. 
+|||
+|-|-|
+| 🧙 | We haven't performed a refactor yet in this project because there are [other mages there who specialize in instruction for that subject](https://courses.getdbt.com/courses/refactoring-sql-for-modularity)! Instead, I'll be providing you with some additional knowledge for working through a refactor. |
+| 🧙 | It's time to audit our newly refactored models against our old models to make sure they're 100% correct. Follow the instructions below for your preferred development style. |
 
-### dbt Cloud
+### dbt Cloud Instructions
   - [ ] Check out the `example/auditing` branch.
   - [ ] From the IDE, navigate into the `_resources/auditing_code/exercise_1` folder.
   - [ ] Open the `audit_compare_relations__eu_lowcost_brass_suppliers.sql` file.
@@ -18,8 +21,7 @@ Sweet! It's time to audit our newly refactored models against our old models to 
     - You can hit the `Compile` button on the auditing code to see what the underlying query of the `audit_helper` function is trying to do.
   - [ ] When you're done, scroll to the bottom of this page to see the answer if you're interested.
 
-
-### dbt Core
+### dbt Core Instructions
   - [ ] Check out the `example/auditing` branch.
   - [ ] From your text editor, navigate into the `_resources/auditing_code/exercise_1` folder.
   - [ ] Move the `audit_compare_relations__eu_lowcost_brass_suppliers.sql` file to the `/analyses` folder.
