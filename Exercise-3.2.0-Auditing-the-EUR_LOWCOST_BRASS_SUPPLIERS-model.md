@@ -3,7 +3,7 @@
 |-|-|
 | 🐱 | I'm working through a refactor, but stakeholders have been pushing me to provide 100% proof that the new model results match the old one - which means I need a way to validate row-by-row and value-by-value. 😞 |
 | 🧙 | Hey, there's a package for that! It's called [audit_helper](https://hub.getdbt.com/dbt-labs/audit_helper/latest/) |
-| 🧙 | There's two other mages in the country who provide training for it. [Here's their information](https://coalesce.getdbt.com/agenda/workshop-dbt-packages-you-didnt-know-you-needed). If you need some basic training, go see them! |
+| 🧙 | There's two other mages in the country who provide training for it. [Here's](https://github.com/dbt-labs/dbt-package-workshop) where you can find their workshop! |
 | 🧙 | Since it looks like you've already got a general idea of how to use it, let's build up those muscles! |
 
 ### dbt Cloud Instructions
