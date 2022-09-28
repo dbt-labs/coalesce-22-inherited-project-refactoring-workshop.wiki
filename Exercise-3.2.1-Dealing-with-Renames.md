@@ -36,6 +36,7 @@ The [`compare_queries` macro](https://github.com/dbt-labs/dbt-audit-helper/tree/
 # Method 2: Renaming at the Consumption Layer
 We saw in the previous method that we can use `audit_helper` to temporarily help us. However, we still need to be considerate of what our overhead will be if the materialized reports don't match up 100% at the time we switch data sets. A better way to solve this is to rename at the consumption layer. This may be in your BI tool, or, if you keep reports in dbt maybe it's at the reporting layer.
 
+### Instructions
 - [ ] Navigate to the `_resources/auditing_code/exercise_3` folder. 
 - [ ] Open the `report__eu_lowcost_brass_suppliers_size_15.sql` file.
 - [ ] Inspect the code in the `/models/reports/report__eu_lowcost_brass_suppliers_size_15.sql` model and compare it with the file in the exercise folder.
@@ -51,7 +52,10 @@ We saw in the previous method that we can use `audit_helper` to temporarily help
   ℹ️ It's also equally important to run both the old and new models at the same time if your underlying data is frequently changing - running 
   them at the same time will ensure the audit is performed on the same data at the same point in time. The command looks something like this:  
   `dbt run -s +report_eu_lowcost_brass_suppliers_size_15 +EUR_LOWCOST_BRASS_SUPPLIERS`
-- [ ] Retry running the audit from [Exercise 3.2.0](https://github.com/dbt-labs/coalesce-22-inherited-project-refactoring-workshop/wiki/Exercise-3.2.0-Auditing-the-EUR_LOWCOST_BRASS_SUPPLIERS-model).
-- [ ]  
+- [ ] Try re-running the audit from [Exercise 3.2.0](https://github.com/dbt-labs/coalesce-22-inherited-project-refactoring-workshop/wiki/Exercise-3.2.0-Auditing-the-EUR_LOWCOST_BRASS_SUPPLIERS-model). The model should now be validated at 100%.
+
+|||
+|-|-|
+| 🧙 | Wow, look at those muscles! You sure are getting intimidating. 😅 |
 
 
