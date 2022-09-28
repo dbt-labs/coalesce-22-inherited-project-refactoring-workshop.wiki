@@ -1,4 +1,4 @@
-### Overview
+# Overview
 |||
 |-|-|
 | 🐱 | Okay, but I still don't know where to start! ;_; |
@@ -6,7 +6,7 @@
 | 🐱 | Let's do this then! I'm ready 😤 |
 | 🧙 | Hey, don't forget your [dbt Project Evaluator README](https://github.com/dbt-labs/dbt-project-evaluator/blob/main/README.md#direct-join-to-source) and [dbt Labs Style Guide!](https://github.com/dbt-labs/corp/blob/main/dbt_style_guide.md) |
 
-### Instructions
+# Instructions
 - [ ] Focus in on the `+EUR_LOWCOST_BRASS_SUPPLIERS+` flow.  
 - [ ] Type `+EUR_LOWCOST_BRASS_SUPPLIERS+` into the `--select` pane located at the bottom of the DAG viewer
       - Hit `enter` or click `Update Graph`  
