@@ -9,10 +9,12 @@ This is an interesting topic for refactoring:
 3. **Is there any other way?**
    There are some things you can do to make your reports match **_right now_**! If your column names don't match when you're ready to switch over, though, you'll still need to consider whether you want to use old or new names for columns going forward depending on how much extra work you have time for.
 
-**Method 1: Use `audit_helper`'s `compare_queries` macro:
-The [`compare_queries` macro](https://github.com/dbt-labs/dbt-audit-helper/tree/0.6.0/#compare_queries-source) allows you to specify the select statements you want to use for the comparison. This is great to temporarily fix things while you're auditing.
+#### Method 1: Compare Queries Macro
+The [`compare_queries` macro](https://github.com/dbt-labs/dbt-audit-helper/tree/0.6.0/#compare_queries-source) allows you to specify the select statements you want to use for the comparison. This is great to temporarily fix things while you're auditing!
 
-### dbt Cloud
+### dbt Cloud Instructions
+
+### dbt Core Instructions
 
 
 
