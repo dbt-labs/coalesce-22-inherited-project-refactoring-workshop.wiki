@@ -4,7 +4,7 @@
 | 🐱 | This is such a messy project - I don't even know where to begin. |
 | 🧙 | Let's take a look at the project and gather some ideas! |
 | 🐱 | Hokay. ;_; |
-| 🧙 | Don't worry - with my guidance, the dbt Project Evaluator README, and the dbt Labs Style Guide we'll be able to come up with something in no time! |
+| 🧙 | Don't worry - with my guidance, the [dbt Project Evaluator README](https://github.com/dbt-labs/dbt-project-evaluator/blob/main/README.md#direct-join-to-source), and the [dbt Labs Style Guide](https://github.com/dbt-labs/corp/blob/main/dbt_style_guide.md) we'll be able to come up with something in no time! |
 
 
 ### Instructions
