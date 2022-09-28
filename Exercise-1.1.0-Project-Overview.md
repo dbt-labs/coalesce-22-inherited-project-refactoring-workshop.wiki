@@ -7,7 +7,7 @@
 | 🧙 | Don't worry - with my guidance, the [dbt Project Evaluator README](https://github.com/dbt-labs/dbt-project-evaluator/blob/main/README.md#direct-join-to-source), and the [dbt Labs Style Guide](https://github.com/dbt-labs/corp/blob/main/dbt_style_guide.md) we'll be able to come up with something in no time! |
 
 
-### Instructions
+# Instructions
   - [ ] [Generate the documentation](https://docs.getdbt.com/docs/building-a-dbt-project/documentation) for the main branch  
   - [ ] Open the [DAG](https://docs.getdbt.com/docs/building-a-dbt-project/documentation#navigating-the-documentation-site) viewer using the 
       icon in the lower right hand corner of the documentation site.
