@@ -14,7 +14,8 @@
 
   &nbsp;
 
-  **DAG**
+  | DAG Notes: |
+  |------------|
   - **_Direct joins from sources_**   
     Joining directly from the source makes it easier to make unintended changes of fundamental data sets.  
 
@@ -29,7 +30,8 @@
     This is typically unnecessary - creating one model which conducts the join and reusing the result set created modularization in our 
     project (making it less complicated), and can be optimized to reduce the load on our compute resources.
     
-  **Folder and File Tree**
+  | Folders and Files Organization Notes: |
+  |---------------------------------------|
   - **_No standard naming conventions_**  
     Onboarding employees won't get any structural information from the file names or folder structure alone. It can be equally hard to use
     and gather information from while developing.
@@ -50,7 +52,8 @@
     Without purposeful layers, our developer's work becomes harder to maintain - there isn't anything flagging whether a model's purpose 
     is to clean data, utilize a step towards the end result, or to be consumed by stakeholders.
 
-  **Code**
+  | Code Notes: |
+  |-------------|
   - **_No coding conventions for yml_**  
     The sources are specified in upper and lower case - as we add more sources, it can be tedious to remember how the sources are cased 
     in order to utilize them.
