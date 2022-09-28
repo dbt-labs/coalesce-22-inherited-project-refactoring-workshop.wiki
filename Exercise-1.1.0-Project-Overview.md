@@ -14,8 +14,6 @@
 
   &nbsp;
 
-  Example notes from the exercises in this unit:
-
   **DAG**
   - **_Direct joins from sources_**   
     Joining directly from the source makes it easier to make unintended changes of fundamental data sets.  
