@@ -1,3 +1,4 @@
+### Overview
 |||
 |-|-|
 | 🐱 | Okay, we've got all these ideas. Now what? |
@@ -5,6 +6,7 @@
 | 🧙 | Here's [a template](https://whimsical.com/template-diagramming-exercise-Lpfs9DUN3E9oL4nB9GsVjz) to help you out with the following exercise! |
 | 🐱 | Awwww yeah! |
 
+### Instructions
 Start implementing better practices for naming and architecture that you flagged in your notes from Lesson 1 as you work through the following exercise. These are the things that we want to keep in mind as we're building out our new DAG - some of the ideas won't be visible until we start working with the code, but we can start by laying out our ideas. The goal is to have a map for our refactor - the path we **actually** take may vary a little, but with our plan we'll be going in the same general direction with all the right stops.
 
 - [ ] Create your first layer of models - one model for each source node.  
