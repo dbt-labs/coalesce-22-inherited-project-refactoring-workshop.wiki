@@ -1,7 +1,12 @@
-### dbt Cloud
+### Overview
+|||
+|-|-|
+|🐱 | I'm tired of creating staging models! |
+|🧙 |You can just use the [`codegen` package](https://hub.getdbt.com/dbt-labs/codegen/latest/)!|
+|🐱| WHAT 👀|
+|🧙 |Yep. I'll show you using the [`generate_base_model` macro](https://github.com/dbt-labs/dbt-codegen/tree/0.8.0/#generate_base_model-source). Follow the instructions below for your preferred development style to learn how! |
 
-  We'll be using the [`generate_base_model` macro](https://github.com/dbt-labs/dbt-codegen/tree/0.8.0/#generate_base_model-source) from the 
-  package.
+### dbt Cloud
   - [ ] Navigate to the project to get prepared for developing.
   - [ ] Create a new branch with this convention `<first initial + last name>/codegen_exercise`   
     Example: `cberger/codegen_exercise`
@@ -21,10 +26,9 @@
   - [ ] Hit the `Compile` button located under the text editor pane.
   - [ ] Copy the code that was generated and paste it into the new `stg_tpch__suppliers.sql` model.
   - [ ] Save your changes.
-  - [ ] **Extra Credit**: 🧙 Now try it out with the rest of the sources - it's that easy!
+  - [ ] 🧙 Now try it out with the rest of the sources for some extra credit - it's that easy!
 
 ### dbt Core
-We'll be using the [`generate_base_model` macro](https://github.com/dbt-labs/dbt-codegen/tree/0.8.0/#generate_base_model-source) from the package.
   - [ ] Navigate to the project to get prepared for developing.
   - [ ] Create a new branch with this convention `<first initial + last name>/codegen_exercise`   
     Example: `cberger/codegen_exercise`
@@ -39,4 +43,4 @@ We'll be using the [`generate_base_model` macro](https://github.com/dbt-labs/dbt
     ```
   - [ ] Copy the code that was generated and paste it into the new `stg_tpch__suppliers.sql` model.
   - [ ] Save and commit your changes.
-  - [ ] **Extra Credit**: 🧙 Now try it out with the rest of the sources - it's that easy!
+  - [ ] 🧙 Now try it out with the rest of the sources for some extra credit - it's that easy!
