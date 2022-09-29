@@ -8,7 +8,7 @@
 | 🐱 | 👀 I'm ready to learn! |
 
 
-## Instructions
+# Instructions
 This method for automating audit validations will use a combination of [singular tests](https://docs.getdbt.com/docs/building-a-dbt-project/tests#singular-tests) and a macro from the [`audit_helper` package](https://hub.getdbt.com/dbt-labs/audit_helper/latest/).
 
 - [ ] Navigate to the `/_resources/auditing_code/exercise_4/` folder.
