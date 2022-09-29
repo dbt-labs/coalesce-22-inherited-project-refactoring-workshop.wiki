@@ -81,3 +81,6 @@
     There is no structure within the model files - logic is nested within other pieces of logic (making it hard to troubleshoot) and fields 
     don't have a standard naming convention which can cause mistakes when learning about what certain pieces of data are.
 </details>
+
+| 🧙 | That was it for this exercise! Ready for Lesson 1 Unit 2? | [Warp to Unit 2](https://github.com/dbt-labs/coalesce-22-inherited-project-refactoring-workshop/wiki/1.-Inspection-and-Identification#unit-2-drilling-down) |
+|-|-|-|
