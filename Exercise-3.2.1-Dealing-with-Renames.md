@@ -58,4 +58,6 @@ We saw in the previous method that we can use `audit_helper` to temporarily help
 |-|-|
 | 🧙 | Wow, look at those muscles! You sure are getting intimidating. 😅 |
 
+| 🧙 | That was it for this exercise! Ready for Lesson 3 Section 2.2? | [Warp to Section 2.2](https://github.com/dbt-labs/coalesce-22-inherited-project-refactoring-workshop/wiki/Exercise-3.2.2-Creating-Auditing-Tests) |
+|-|-|-|
 
