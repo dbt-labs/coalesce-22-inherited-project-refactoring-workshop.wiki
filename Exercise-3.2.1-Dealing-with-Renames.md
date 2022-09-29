@@ -1,8 +1,8 @@
 # Overview
 |||
 |-|-|
-| 🐱 | It wasn't fun running in to that error. |
-| 🧙 | No, it wasn't! But it provides some great context on things you should consider while you're actually refactoring the code. |
+| 🐱 | It wasn't fun running into that error. |
+| 🧙 | No, it wasn't! But it provides some great context on things you should consider while you're refactoring the code. |
 | 🧙 | Let's get some training in to understand our options for dealing with this! |
 
 In our previous exercise, we learned that `audit_helper` was encountering an issue because the two data sets we were comparing had different column names as the result. 
@@ -22,7 +22,7 @@ The [`compare_queries` macro](https://github.com/dbt-labs/dbt-audit-helper/tree/
 - [ ] Navigate to the `_resources/auditing_code/exercise_2` folder.
 - [ ] Open the `audit_compare_queries__eu_lowcost_brass_suppliers.sql` file. This uses the `compare_queries` macro and selects all from the old data set, then renames the columns from the new data set for comparison.
 - [ ] Hit the `Preview` button below the text editor pane.
-- [ ] Success! You should have gotten a 100% Match. Continue on to Method 2.
+- [ ] Success! You should have gotten a 100% Match. Continue to Method 2.
 
 ## dbt Core Instructions
 - [ ] Navigate to the `_resources/auditing_code/exercise_2` folder.
@@ -31,7 +31,7 @@ The [`compare_queries` macro](https://github.com/dbt-labs/dbt-audit-helper/tree/
 - [ ] Copy the code from the `/target/compiled/analyses/audit_compare_queries__eu_lowcost_brass_suppliers.sql` file.
 - [ ] Run the query in your query runner.
 - [ ] Success! You should have gotten a 100% Match. 
-- [ ] Move the `audit_compare_relations__eu_lowcost_brass_suppliers.sql` file back to the `/_resources/audit_code/exercise_2` folder and continue on to Method 2.
+- [ ] Move the `audit_compare_relations__eu_lowcost_brass_suppliers.sql` file back to the `/_resources/audit_code/exercise_2` folder and continue to Method 2.
 
 # Method 2: Renaming at the Consumption Layer
 We saw in the previous method that we can use `audit_helper` to temporarily help us. However, we still need to be considerate of what our overhead will be if the materialized reports don't match up 100% at the time we switch data sets. A better way to solve this is to rename at the consumption layer. This may be in your BI tool, or, if you keep reports in dbt maybe it's at the reporting layer.
@@ -43,7 +43,7 @@ We saw in the previous method that we can use `audit_helper` to temporarily help
 
 |||
 |-|-|
-| 🧙 | Notice in the exercise code how an ending CTE takes care of the renaming for reporting - this is a great method which helps keep names that are useful in development separate from the names chosen for reporting reasons. This provides stability in the development workflow - as we spoke about in our previous lessons about separations that should be made between standard business logic vs. business intelligence logic, the same should happen for column naming. Nice names can be hard to work with and can change frequently based on how something is being understood in a report, which leads to more volatility. Because of this, it's best to push any non-standard naming as far as you can toward the consumption layer. |
+| 🧙 | Notice in the exercise code how an ending CTE takes care of the renaming for reporting - this is a great method that helps keep names that are useful in development separate from the names chosen for reporting reasons. This provides stability in the development workflow - as we spoke about in our previous lessons about separations that should be made between standard business logic vs. business intelligence logic, the same should happen for column naming. Nice names can be hard to work with and can change frequently based on how something is being understood in a report, which leads to more volatility. Because of this, it's best to push any non-standard naming as far as you can toward the consumption layer. |
 - [ ] Replace the code in the `report__eu_lowcost_brass_suppliers_size_15` model under `/reports` with the code from the file in the 
   `/exercise_3` folder.
 - [ ] Re-run your model by executing `dbt run -s report__eu_lowcost_brass_suppliers_size_15` - This is important because `audit_helper` is 
