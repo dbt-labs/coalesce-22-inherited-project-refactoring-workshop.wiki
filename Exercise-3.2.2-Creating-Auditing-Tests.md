@@ -42,5 +42,5 @@ Because we've just added the `audit_helper` snippets as tests, we can now run ou
   - If you're getting an error on the `audit_tests__eu_lowcost_brass_suppliers` test, be sure that you've completed the previous lesson! This 
     builds off of our changes to the `report__eu_lowcost_brass_suppliers_size_15` model.
 
-| 🧙 | That was it for this exercise! Ready to wrap up with Lesson 3 Units 3 and 4? | [Warp back to Lesson 3](https://github.com/dbt-labs/coalesce-22-inherited-project-refactoring-workshop/wiki/3.-Tooling-and-Refinement) |
+| 🧙 | That was it for this exercise! Ready to wrap up with Lesson 3 Units 3 and 4? | [Warp back to Lesson 3](https://github.com/dbt-labs/coalesce-22-inherited-project-refactoring-workshop/wiki/3.-Tooling-and-Refinement#unit-3-advanced-layering) |
 |-|-|-|
