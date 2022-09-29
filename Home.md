@@ -12,4 +12,7 @@ This workshop consists of three parts:
 :green_book: Part 2: [Planning and Mapping](https://github.com/dbt-labs/coalesce-22-inherited-project-refactoring-workshop/wiki/2.-Planning-and-Mapping)  
 :blue_book: Part 3: [Tooling and Refinement](https://github.com/dbt-labs/coalesce-22-inherited-project-refactoring-workshop/wiki/3.-Tooling-and-Refinement)  
 
+| :warning: | If you haven't prepared, go back and complete the steps in the [README](https://github.com/dbt-labs/coalesce-22-inherited-project-refactoring-workshop/blob/main/README.md) before starting. |
+|-|
+
 Are you ready? [Let's dive in](https://github.com/dbt-labs/coalesce-22-inherited-project-refactoring-workshop/wiki/1.-Inspection-and-Identification)!
