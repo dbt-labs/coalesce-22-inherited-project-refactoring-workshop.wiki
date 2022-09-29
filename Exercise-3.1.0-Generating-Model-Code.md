@@ -44,3 +44,6 @@
   - [ ] Copy the code that was generated and paste it into the new `stg_tpch__suppliers.sql` model.
   - [ ] Save and commit your changes.
   - [ ] 🧙 Now try it out with the rest of the sources for some extra credit - it's that easy!
+
+| 🧙 | That was it for this exercise! Ready for Lesson 3 Unit 2? | [Warp to Unit 2](https://github.com/dbt-labs/coalesce-22-inherited-project-refactoring-workshop/wiki/3.-Tooling-and-Refinement#unit-2-auditing-and-verification) |
+|-|-|-|
