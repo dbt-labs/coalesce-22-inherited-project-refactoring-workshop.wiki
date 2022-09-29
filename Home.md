@@ -1,6 +1,6 @@
 :mage: Glad to see you've made it to training... welcome!
 
-This training won't jump in to hands-on code refactoring, but [the repository](https://github.com/dbt-labs/coalesce-22-inherited-project-refactoring-workshop) has all the code you need to practice this skill. The free dbt [Refactoring course](https://courses.getdbt.com/courses/refactoring-sql-for-modularity) has plenty of guided instruction for working through a migration and refactor. If you'd like to really build those muscles, we suggest taking this course and then trying out your refactoring skills on the code in the repository once you've completed this workshop!
+This training won't jump into hands-on code refactoring, but [the repository](https://github.com/dbt-labs/coalesce-22-inherited-project-refactoring-workshop) has all the code you need to practice this skill. The free dbt [Refactoring course](https://courses.getdbt.com/courses/refactoring-sql-for-modularity) has plenty of guided instruction for working through a migration and refactor. If you'd like to really build those muscles, we suggest taking this course and then trying out your refactoring skills on the code in the repository once you've completed this workshop!
 
 While the Refactoring course focuses on migrating code from one system to another, this course focuses on inheriting a project which has already been built. This gives you a unique opportunity to build on some essential skills for refactoring:
 - Inspecting a project and identifying focus areas for improvement
