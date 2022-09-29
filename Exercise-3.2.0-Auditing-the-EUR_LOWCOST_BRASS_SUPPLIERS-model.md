@@ -82,3 +82,6 @@
    The issue occurred because the two models being compared had different column names in their result sets. This is a great topic to explore - continue on to the next exercise to see how we can resolve this!
 
 </details>
+
+| 🧙 | That was it for this exercise! Ready for Lesson 3 Section 2.1? | [Warp to Section 2.1](https://github.com/dbt-labs/coalesce-22-inherited-project-refactoring-workshop/wiki/Exercise-3.2.1-Dealing-with-Renames) |
+|-|-|-|
