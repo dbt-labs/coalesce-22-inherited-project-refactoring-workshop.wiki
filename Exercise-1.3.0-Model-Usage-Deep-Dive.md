@@ -83,3 +83,7 @@
 | 🐱 | I did it! |
 | 🧙 | Sweet! This exercise was pretty straightforward, but there many times where the distinction between solid business logic and more volatile logic isn't clear. Going forward, remember this: solid business logic contains transformations and relations which don't change often and should be scoped with the rest of the data team. Business intelligence logic is more volatile in nature and caters to a specific need for analysis at certain points in time.  |
 | 🐱 | I can't wait to get these two ideas separated. It'll make things much easier for scoping out and assigning work! |
+
+
+| 🧙 | That was it for this exercise and lesson! Ready for Lesson 2? | [Warp to Lesson 2](https://github.com/dbt-labs/coalesce-22-inherited-project-refactoring-workshop/wiki/2.-Planning-and-Mapping) |
+|-|-|-|
