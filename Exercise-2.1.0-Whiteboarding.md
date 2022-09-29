@@ -41,5 +41,7 @@ Start implementing better practices for naming and architecture that you flagged
 
   You can check out Christine and Lauren's idea for the refactor [here](https://whimsical.com/lesson-2-refactor-uk-lowcost-brass-suppliers-Uf2nNCWfkWFx2eMAPrJZy2)!
 
-
 </details>
+
+| 🧙 | That was it for this exercise and lesson! Ready for Lesson 3? | [Warp to Lesson 3](https://github.com/dbt-labs/coalesce-22-inherited-project-refactoring-workshop/wiki/3.-Tooling-and-Refinement) |
+|-|-|-|
