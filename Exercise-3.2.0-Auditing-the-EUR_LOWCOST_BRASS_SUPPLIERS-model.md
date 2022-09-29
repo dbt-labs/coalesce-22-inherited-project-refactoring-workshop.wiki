@@ -8,6 +8,7 @@
 
 # dbt Cloud Instructions
   - [ ] Check out the `example/auditing` branch.
+  - [ ] Execute a `dbt run` to ensure all models are built in the warehouse. 
   - [ ] From the IDE, navigate into the `_resources/auditing_code/exercise_1` folder.
   - [ ] Open the `audit_compare_relations__uk_lowcost_brass_suppliers.sql` file.
   - [ ] Hit `Preview`. 
@@ -41,6 +42,7 @@
 
 # dbt Core Instructions
   - [ ] Check out the `example/auditing` branch.
+  - [ ] Execute a `dbt run` to ensure all models are built in the warehouse. 
   - [ ] From your text editor, navigate into the `_resources/auditing_code/exercise_1` folder.
   - [ ] Move the two files from the exercise folder to the `/analyses` folder.
   - [ ] Run `dbt compile`.
