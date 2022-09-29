@@ -7,7 +7,7 @@
 |🧙 | Yep. I'll show you using the [`generate_base_model` macro](https://github.com/dbt-labs/dbt-codegen/tree/0.8.0/#generate_base_model-source). Follow the instructions below for your preferred development style to learn how! |
 
 # dbt Cloud Instructions
-  - [ ] Navigate to the project to get prepared for developing.
+  - [ ] Navigate to your project in dbt Cloud and click the `Develop` tab.
   - [ ] Create a new branch with this convention `<first initial + last name>/codegen_exercise`   
     Example: `cberger/codegen_exercise`
   - [ ] Run `dbt deps` to install the packages that are included. The package we'll be using is `codegen`.
@@ -29,8 +29,8 @@
   - [ ] 🧙 Now try it out with the rest of the sources for some extra credit - it's that easy!
 
 # dbt Core Instructions
-  - [ ] Navigate to the project to get prepared for developing.
-  - [ ] Create a new branch with this convention `<first initial + last name>/codegen_exercise`   
+  - [ ] Navigate to the project via the command line and open it within your text editor.
+  - [ ] From command line, create a new branch with this convention `<first initial + last name>/codegen_exercise`   
     Example: `cberger/codegen_exercise`
   - [ ] Run `dbt deps` to install the packages that are included. The package we'll be using is `codegen`.
   - [ ] Create a new folder within the `/models` folder called `staging`.
