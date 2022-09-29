@@ -10,7 +10,7 @@
   - `min_supply_cost`
   - `EUR_LOWCOST_BRASS_SUPPLIERS`
   - `UK_Lowcost_Brass_Suppliers`
-- [ ] Think about your answers for the following questions:
+- [ ] Think about your answers to the following questions:
   - ❓ What types of joins are happening? 
   - ❓ Do those joins allow for flexible usage of the result set?
   - ❓ Which filters are being used? 
@@ -20,12 +20,12 @@
 |||
 |-|-|
 | 🐱 | Alright, I looked around... what exactly am I looking for? 😅 |
-| 🧙 | It's always good to get a general idea of what the models are doing, but we should focus mainly on how the data sets relate and how they're being consumed. We may touch lightly on the actual transformations happening - that can inform of us what we *can* do. |
+| 🧙 | It's always good to get a general idea of what the models are doing, but we should focus mainly on how the data sets relate and how they're being consumed. We may touch lightly on the actual transformations happening, which will better inform us of what we *can* do. |
 | 🧙 | [Here's an exercise](https://whimsical.com/template-decluttering-exercise-DsL7x9VgdNgLKi5ujBtVM4) that will help you in decluttering those findings! |
 
 - [ ] If you haven't already, copy the [decluttering exercise](https://whimsical.com/template-decluttering-exercise-DsL7x9VgdNgLKi5ujBtVM4)
 
-  In your copy of the decluttering exercise, the logic for how our data relates and is consumed have been added.  
+  In your copy of the decluttering exercise, pieces of logic for how our data relates and is consumed have been added.  
 
   You have two spaces:  
   - Solid Business Logic
@@ -44,7 +44,7 @@
   |---------------|
 
   - ❓ What types of joins are happening?  
-    It looks like there are inner joins happening.
+    It looks like inner joins are used.
 
   - ❓ Do those joins allow for flexible usage of the result set?  
     The joins limit the data set to only records found in both tables.
@@ -81,7 +81,7 @@
 |||
 |-|-|
 | 🐱 | I did it! |
-| 🧙 | Sweet! This exercise was pretty straightforward, but there many times where the distinction between solid business logic and more volatile logic isn't clear. Going forward, remember this: solid business logic contains transformations and relations which don't change often and should be scoped with the rest of the data team. Business intelligence logic is more volatile in nature and caters to a specific need for analysis at certain points in time.  |
+| 🧙 | Sweet! This exercise was pretty straightforward, but there are many times when the distinction between solid business logic and more volatile logic isn't clear. Going forward, remember this: solid business logic contains transformations and relations which don't change often and should be scoped with the rest of the data team. Business intelligence logic is more volatile and caters to a specific need for analysis at certain points in time.  |
 | 🐱 | I can't wait to get these two ideas separated. It'll make things much easier for scoping out and assigning work! |
 
 
