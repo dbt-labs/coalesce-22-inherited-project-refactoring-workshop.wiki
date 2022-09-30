@@ -18,9 +18,9 @@
     - ❓ What are some ways you could accomplish how this is used in fewer models?
     - ❓ Is the logic in the model complex? Does it warrant being a separate model?
     - ❓ Is this model used by more than one model?
-    - ❓ Why does the `UK_Lowcost_Brass_Suppliers` model join in `supplier` data when it is already used in its dependency
+  - ❓ Why does the `UK_Lowcost_Brass_Suppliers` model join in `supplier` data when it is already used in its dependency
        `EUR_LOWCOST_BRASS_SUPPPLIERS`?
-    - ❓ Could we create one model to supply enough data for creating both the `EUR` and `UK` models? Why or why not?
+  - ❓ Could we create one model to supply enough data for creating both the `EUR` and `UK` models? Why or why not?
     
 &nbsp;
      
