@@ -11,8 +11,9 @@
   - [ ] [Generate the documentation](https://docs.getdbt.com/docs/building-a-dbt-project/documentation) for the main branch  
   - [ ] Open the [DAG](https://docs.getdbt.com/docs/building-a-dbt-project/documentation#navigating-the-documentation-site) viewer using the 
       icon in the lower right-hand corner of the documentation site.
-  - [ ] Inspect the full DAG and code for inefficient practices at a high level.  
-      - Keep the dbt Project Evaluator README dbt Labs style guide open as a reference.  
+  - [ ] Inspect the full DAG and code for inefficient practices at a high level.
+      - Keep the dbt Project Evaluator README dbt Labs style guide open as a reference.
+      - You can also use [this slide](https://docs.google.com/presentation/d/1utIkBAITLGuatzWetJbs6ZU6sg1SWhsJarCcAyRcz94/edit#slide=id.g15d515f40ac_1_10) from the live workshop as a quick reference.
   - [ ] Take mental or physical notes of practices which:  
       - are possible inefficiencies according to the project evaluator README
       - should be tidied up according to the style guide
