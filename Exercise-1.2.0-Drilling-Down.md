@@ -54,7 +54,7 @@
       No
 
   - **_:question: Why does the `UK_Lowcost_Brass_Suppliers` model join in `supplier` data when it is already used in its dependency 
-    `EUR_LOWCOST_BRASS_SUPPPLIERS`?_**  
+    `EUR_LOWCOST_BRASS_SUPPLIERS`?_**  
     It looks like it needed the field `availqty`, but it was not made available for one reason or another in the `EUR` model.
 
   - **_:question: Could we create one model to supply enough data for creating both the `EUR` and `UK` models? Why or why not?_**  
