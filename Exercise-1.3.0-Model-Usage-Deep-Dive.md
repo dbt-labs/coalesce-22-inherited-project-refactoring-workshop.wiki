@@ -23,13 +23,15 @@
 | 🧙 | It's always good to get a general idea of what the models are doing, but we should focus mainly on how the data sets relate and how they're being consumed. We may touch lightly on the actual transformations happening, which will better inform us of what we *can* do. |
 | 🧙 | [Here's an exercise](https://whimsical.com/template-decluttering-exercise-DsL7x9VgdNgLKi5ujBtVM4) that will help you in decluttering those findings! |
 
+- [ ] Take a look at slides 13-20 [here](https://docs.google.com/presentation/d/1utIkBAITLGuatzWetJbs6ZU6sg1SWhsJarCcAyRcz94/edit#slide=id.gff7ac4b7f4_1_206) to get familiar with core vs. analytics logic.
+
 - [ ] If you haven't already, copy the [decluttering exercise](https://whimsical.com/template-decluttering-exercise-DsL7x9VgdNgLKi5ujBtVM4)
 
   In your copy of the decluttering exercise, pieces of logic for how our data relates and is consumed have been added.  
-
+  
   You have two spaces:  
-  - Solid Business Logic
-  - Business Intelligence Logic  
+  - Core Business Logic
+  - Analytics Logic  
 
 - [ ] Move each piece of logic to the areas you think they fit most.
 
@@ -59,7 +61,7 @@
   | Decluttering Exercise: |
   |------------------------|
   
-  **Solid Business Logic**  
+  **Core Logic**  
   - `p_partkey = ps_partkey`
   - `s_suppkey = ps_suppkey`
   - `s_nationkey = n_nationkey`
@@ -70,7 +72,7 @@
   - `where part supplier cost is equal to the lowest in region`  
      This could be made into core business logic, but as a flag rather than a filter so that it's easier to select.
 
-  **Business Intelligence Logic**  
+  **Analytics Logic**  
   - `p_size = 15`
   - `r_name = 'EUROPE'`
   - `n_name = 'UNITED KINGDOM'`
@@ -86,8 +88,8 @@
 |||
 |-|-|
 | 🐱 | I did it! |
-| 🧙 | Sweet! This exercise was pretty straightforward, but there are many times when the distinction between solid business logic and more volatile logic isn't clear. Going forward, remember this: solid business logic contains transformations and relations which don't change often and should be scoped with the rest of the data team. Business intelligence logic is more volatile and caters to a specific need for analysis at certain points in time.  |
-| 🐱 | I can't wait to get these two ideas separated. It'll make things much easier for scoping out and assigning work! |
+| 🧙 | Sweet! This exercise was pretty straightforward, but there are many times when the distinction between solid core logic and more volatile analytics isn't clear. Going forward, remember this: core logic contains transformations and relations which don't change often and should be scoped with the rest of the data team. Analytics logic is more volatile and caters to a specific need for analysis at certain points in time.  |
+| 🐱 | I can't wait to get these two ideas separated. It'll make it much easier for scoping out and assigning work! |
 
 
 | 🧙 | That was it for this exercise and lesson! Ready for Lesson 2? | [Warp to Lesson 2](https://github.com/dbt-labs/coalesce-22-inherited-project-refactoring-workshop/wiki/2.-Planning-and-Mapping) |
