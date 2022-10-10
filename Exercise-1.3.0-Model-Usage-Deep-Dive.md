@@ -64,16 +64,21 @@
   - `s_suppkey = ps_suppkey`
   - `s_nationkey = n_nationkey`
   - `n_regionkey = r_regionkey`
+  - `p_type LIKE '%BRASS'`
+     There are probably many uses to filter to material type, and assuming there's no native field for this, 
+     there will probably be a lot of regex involved. We could make this easier by categorizing these in dbt!
   - `where part supplier cost is equal to the lowest in region`  
-     (Maybe?) This could be made into solid business logic, but as a flag rather than a filter.
+     This could be made into core business logic, but as a flag rather than a filter so that it's easier to select.
 
   **Business Intelligence Logic**  
   - `p_size = 15`
-  - `p_type LIKE '%BRASS'`
   - `r_name = 'EUROPE'`
   - `n_name = 'UNITED KINGDOM'`
+  - `p_type LIKE '%BRASS'`
+     Filtering to material type would exist in the business intelligence layer, but could be easier with some
+     nicer categories that don't involve regex.
   - `where part supplier cost is equal to the lowest in region`  
-     This would exist at the BI layer, but the work to get a flag on cost could be made easier from the business logic side.
+     Filtering on this would exist in the business intelligence layer, but could be easier with a flag on the rows.
 </details>
 
 &nbsp;
