@@ -25,6 +25,8 @@
 
   &nbsp;
 
+  ![](https://github.com/dbt-labs/coalesce-22-inherited-project-refactoring-workshop/blob/main/.github/gifs/exercise_1%20.gif)
+
   | DAG Notes: |
   |------------|
   - **_Direct joins from sources_**   
