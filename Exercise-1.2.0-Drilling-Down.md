@@ -64,5 +64,5 @@ Now we're going to focus on one flow of data - we want to choose a small chunk o
     data set and then filter easily for each model based on their needs.
 </details>
 
-| 🧙 | That was it for this exercise! Ready for Lesson 1 Unit 3? | [Warp to Unit 3](https://github.com/dbt-labs/coalesce-22-inherited-project-refactoring-workshop/wiki/1.-Inspection-and-Identification#unit-3-model-usage-deep-dive) |
+| 🧙 | That was it for this exercise! Ready for Lesson 1 Unit 3? | [Warp to Unit 3](https://github.com/dbt-labs/coalesce-22-inherited-project-refactoring-workshop/wiki/Exercise-1.3.0-Model-Usage-Deep-Dive) |
 |-|-|-|
