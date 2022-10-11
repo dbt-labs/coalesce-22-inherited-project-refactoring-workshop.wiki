@@ -86,5 +86,5 @@ We want to gain an understanding of important focal points for our refactor. In 
     don't have a standard naming convention which can cause mistakes when learning about what certain pieces of data are.
 </details>
 
-| 🧙 | That was it for this exercise! Ready for Lesson 1 Unit 2? | [Warp to Unit 2](https://github.com/dbt-labs/coalesce-22-inherited-project-refactoring-workshop/wiki/1.-Inspection-and-Identification#unit-2-drilling-down) |
+| 🧙 | That was it for this exercise! Ready for Lesson 1 Unit 2? | [Warp to Unit 2](https://github.com/dbt-labs/coalesce-22-inherited-project-refactoring-workshop/wiki/Exercise-1.2.0-Drilling-Down) |
 |-|-|-|
