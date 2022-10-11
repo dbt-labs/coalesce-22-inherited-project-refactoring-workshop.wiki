@@ -47,5 +47,5 @@ Creating a bunch of staging models can be tedious! Thankfully, there's a package
   - [ ] Save and commit your changes.
   - [ ] 🧙 Now try it out with the rest of the sources for some extra credit - it's that easy!
 
-| 🧙 | That was it for this exercise! Ready for Lesson 3 Unit 2? | [Warp to Unit 2](https://github.com/dbt-labs/coalesce-22-inherited-project-refactoring-workshop/wiki/3.-Tooling-and-Refinement#unit-2-auditing-and-verification) |
+| 🧙 | That was it for this exercise! Ready for Lesson 3 Unit 2? | [Warp to Unit 2](https://github.com/dbt-labs/coalesce-22-inherited-project-refactoring-workshop/wiki/Exercise-3.2.0-Auditing-the-EUR_LOWCOST_BRASS_SUPPLIERS-model) |
 |-|-|-|
