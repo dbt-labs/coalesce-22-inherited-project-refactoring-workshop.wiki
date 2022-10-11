@@ -6,6 +6,8 @@
 | 🧙 | Two other mages in the country provide training for it. [Here's](https://github.com/dbt-labs/dbt-package-workshop) where you can find their workshop! |
 | 🧙 | Since it looks like you've already got a general idea of how to use it, let's build up those muscles! |
 
+This branch contains a refactor for the +UK_Lowcost_Brass_Suppliers flow. We need to ensure the data is 100% correct on a row-by-row, value-by-value basis. We could write up something ourselves, but why do that when we've got the [audit_helper](https://hub.getdbt.com/dbt-labs/audit_helper/latest/) package?
+
 # dbt Cloud Instructions
   - [ ] Check out the `example/auditing` branch.
   - [ ] Execute a `dbt run` to ensure all models are built in the warehouse. 
