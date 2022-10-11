@@ -6,6 +6,8 @@
 | 🐱 | Let's do this then! I'm ready 😤 |
 | 🧙 | Hey, don't forget your [dbt Project Evaluator README](https://github.com/dbt-labs/dbt-project-evaluator/blob/main/README.md#direct-join-to-source) and [dbt Labs Style Guide!](https://github.com/dbt-labs/corp/blob/main/dbt_style_guide.md) |
 
+Now we're going to focus on one flow of data - we want to choose a small chunk of work to inspect. This will help give us ideas for how we'd like to refactor, and isn't as overwhelming as looking at the entire DAG!
+
 # Instructions
 - [ ] Focus in on the `+EUR_LOWCOST_BRASS_SUPPLIERS+` flow.  
 - [ ] Type `+EUR_LOWCOST_BRASS_SUPPLIERS+` into the `--select` pane located at the bottom of the DAG viewer
