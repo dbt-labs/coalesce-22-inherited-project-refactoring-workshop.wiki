@@ -6,6 +6,8 @@
 | 🧙 | Here's [a template](https://whimsical.com/template-diagramming-exercise-Lpfs9DUN3E9oL4nB9GsVjz) to help you out with the following exercise! |
 | 🐱 | Awwww yeah! |
 
+We're going to start putting things on paper to start solidifying our ideas by creating a visual representation. This isn't just for us - it also helps our team review, brainstorm, and align on the game plan.
+
 # Instructions
 Start implementing better practices for naming and architecture that you flagged in your notes from Lesson 1 as you work through the following exercise. These are the things that we want to keep in mind as we're building out our new DAG - some of the ideas won't be implemented until we start working with the code but we can start by laying out our ideas. The goal is to have a map for our refactor - the path we **actually** take may vary a little. However, creating a plan will ensure we move in the same general direction and make all the right stops.
 
