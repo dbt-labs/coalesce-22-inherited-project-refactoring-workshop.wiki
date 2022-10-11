@@ -5,6 +5,8 @@
 | 🧙 | Of course we do! Let's get a rough idea of what's going on in these models. |
 | 🐱 | Nice! I'm ready to poke around to see what I'll find. 🕵️ |
 
+Finally, we're going to dip our feet into the code and get some general ideas about how we're going to organize it.
+
 # Instructions
 - [ ] Inspect the code for the following models:
   - `min_supply_cost`
