@@ -6,6 +6,8 @@
 |🐱 | WHAT 👀|
 |🧙 | Yep. I'll show you using the [`generate_base_model` macro](https://github.com/dbt-labs/dbt-codegen/tree/0.8.0/#generate_base_model-source). Follow the instructions below for your preferred development style to learn how! |
 
+Creating a bunch of staging models can be tedious! Thankfully, there's a package that helps with that - [codegen](https://hub.getdbt.com/dbt-labs/codegen/latest/)!
+
 # dbt Cloud Instructions
   - [ ] Navigate to your project in dbt Cloud and click the `Develop` tab.
   - [ ] Create a new branch with this convention `<first initial + last name>/codegen_exercise`   
