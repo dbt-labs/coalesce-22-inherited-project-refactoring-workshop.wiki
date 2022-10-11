@@ -5,7 +5,7 @@ This training won't jump into hands-on code refactoring, but [the repository](ht
 While the Refactoring course focuses on migrating code from one system to another, this course focuses on inheriting a project which has already been built. This gives you a unique opportunity to build on some essential skills for refactoring:
 - Inspecting a project and identifying focus areas for improvement
 - Planning a refactor and mapping out the path
-- Building skills for refining your roadmap easing the refactoring process
+- Building skills for refining your roadmap easing and the refactoring process
 
 This workshop consists of three parts:  
 :orange_book: Part 1: [Inspection and Identification](https://github.com/dbt-labs/coalesce-22-inherited-project-refactoring-workshop/wiki/1.-Inspection-and-Identification)  
