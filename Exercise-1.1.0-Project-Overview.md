@@ -6,6 +6,7 @@
 | 🐱 | Hokay. ;_; |
 | 🧙 | Don't worry - with my guidance, the [dbt Project Evaluator README](https://github.com/dbt-labs/dbt-project-evaluator/blob/main/README.md#direct-join-to-source), and the [dbt Labs Style Guide](https://github.com/dbt-labs/corp/blob/main/dbt_style_guide.md) we'll be able to come up with something in no time! |
 
+We want to gain an understanding of important focal points for our refactor. In this section, we'll be giving the project a broad overview. Our findings will get us going in the right direction and come in handy when we're ready to plan additional training or revamp onboarding materials. We don't need to understand the logic completely at this point!
 
 # Instructions
   - [ ] [Generate the documentation](https://docs.getdbt.com/docs/building-a-dbt-project/documentation) for the main branch  
